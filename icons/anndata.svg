@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 10 200 200" width="64" height="64" stroke-linejoin="round" stroke-linecap="round">
+  <!-- scverse/scverse.github.io: static/img/icons/anndata.svg, adjusted for inline size -->
+  <g id="anndata" fill="none" stroke="#5594ac" stroke-width="16">
+    <rect x="60" y="69.461" width="130" height="130" />
+    <rect x="10" y="69.461" width="31" height="130" />
+    <path d="M190,49.461l0,-30l-130,0l0,30l130,0Z" />
+  </g>
+</svg>

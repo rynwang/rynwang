@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="64" height="64" stroke-linejoin="round" stroke-linecap="round">
+  <!-- From banner.svg: #rdkit -->
+  <radialGradient id="rdkit-blue">
+    <stop stop-color="#f2f2ff" />
+    <stop offset=".28" stop-color="#e4e4ff" />
+    <stop offset="1" stop-color="#3333ff" />
+  </radialGradient>
+  <circle cx="50" cy="50" r="50" fill="url(#rdkit-blue)" />
+  <g stroke="#080820" stroke-width="3.8" fill="none">
+    <path d="M15 61V39h6a6 6 0 0 1 0 12h-6m6 0 7 10" />
+    <path d="M33 39h5q9 0 9 11t-9 11h-5Z" />
+    <path d="M53 39v22m0-9 12-13M57 48l9 13M71 46v15M80 40v17q0 5 6 4M76 46h10" />
+  </g>
+  <circle cx="71" cy="39.5" r="2.2" fill="#080820" />
+</svg>

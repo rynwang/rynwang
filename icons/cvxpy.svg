@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" width="64" height="64" stroke-linejoin="round" stroke-linecap="round">
+  <!-- From banner.svg: #cvxpy -->
+  <circle cx="24" cy="24" r="24" fill="#fff" />
+  <g fill="none" stroke-width="1.65">
+    <path d="M7 15C7 44 30 47 31.5 13M41 15C41 44 18 47 16.5 13" stroke="#4da1d8" />
+    <path d="M13.5 10C13.5 47 34.5 47 34.5 10" stroke="#3d2e88" />
+  </g>
+</svg>
