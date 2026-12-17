@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
      width="960" height="220" viewBox="0 0 960 220" role="img" aria-labelledby="title desc">
   <title id="title">Ryn Wang: LLM inference, AI4S, fintech, and autonomous driving</title>
-  <desc id="desc">Top-2 mixture-of-experts routing. Each token visits two of four experts before the outputs are combined.</desc>
+  <desc id="desc">MoE routing, a DNA double helix, a candlestick chart, and a car tracking nearby vehicles.</desc>
   <style>
     text { font-family: "Helvetica Neue", Arial, sans-serif }
     .pair { stroke: currentColor; fill: none; stroke-width: 2 }
@@ -16,10 +16,36 @@
       0% { stroke-dashoffset: 4 }
       45%, 100% { stroke-dashoffset: -101 }
     }
+    @keyframes scene {
+      0%, 23%, 100% { opacity: 1 }
+      25%, 98% { opacity: 0 }
+    }
+    @keyframes highlight {
+      0%, 23%, 100% { fill: #61e6cd }
+      25%, 98% { fill: #bdcddd }
+    }
+    @keyframes scan { from { transform: translateX(-240px) } to { transform: translateX(240px) } }
+    @keyframes draw { from { stroke-dashoffset: 640 } 85%, 100% { stroke-dashoffset: 0 } }
+    @keyframes drive { to { stroke-dashoffset: -48 } }
+    @keyframes sense {
+      from { transform: scale(.3); opacity: 1 }
+      to { transform: scale(1); opacity: 0 }
+    }
     @media (prefers-reduced-motion: no-preference) {
+      .scene { animation: scene 24s linear infinite }
+      .label { animation: highlight 24s linear infinite }
+      .science { animation-delay: -18s }
+      .finance { animation-delay: -12s }
+      .driving { animation-delay: -6s }
       .pair { animation: select 6s linear infinite }
       .signal { animation: travel 6s linear infinite }
       .second, .second .signal { animation-delay: -3s }
+      /* Start at the beginning of the 2% crossfade, while the scene is invisible. */
+      .scan { animation: scan 6s linear -.48s infinite }
+      .trend { animation: draw 6s ease-in-out -.48s infinite }
+      .lanes { animation: drive .75s linear infinite }
+      .pulse { animation: sense 2s ease-out infinite }
+      .echo { animation-delay: -1s }
     }
   </style>
   <defs>
@@ -46,35 +72,98 @@
       <path pathLength="100" d="M416 110H504C566 110 556 86 622 86H698C764 86 754 110 816 110H904"/>
       <path pathLength="100" d="M416 110H504C566 110 556 182 622 182H698C764 182 754 110 816 110H904"/>
     </g>
+    <g id="bases" stroke-width="5" stroke-linecap="round">
+      <path d="M15 -29V29 M30 -51V51 M45 -64V64 M60 -69V69 M75 -64V64 M90 -51V51 M105 -29V29"/>
+    </g>
+    <path id="strand" d="M420 110C460 14 500 14 540 110S620 206 660 110S740 14 780 110S860 206 900 110"/>
+    <clipPath id="scan-window">
+      <rect class="scan" x="609" y="24" width="102" height="172" rx="10"/>
+    </clipPath>
+    <g id="car" stroke="currentColor" stroke-width="1.5">
+      <rect x="-18" y="-32" width="36" height="64" rx="10" fill="#13283a"/>
+      <path d="M-14 -19Q0 -24 14 -19L11 -9H-11Z M-11 13H11L14 21Q0 24 -14 21Z" fill="currentColor" opacity=".65"/>
+      <path d="M-14 -26h7 M7 -26h7 M-14 26h7 M7 26h7" stroke-width="3"/>
+    </g>
+    <g id="tracked" color="#b0a2ff">
+      <use xlink:href="#car"/>
+      <path d="M-27 -28v-12h12 M15 -40h12v12 M27 28v12h-12 M-15 40h-12v-12" stroke="currentColor" stroke-width="2" fill="none"/>
+    </g>
   </defs>
 
   <rect width="960" height="220" rx="16" fill="url(#bg)"/>
   <rect x="376" width="584" height="220" rx="16" fill="url(#dots)"/>
   <path d="M48 59l7-16h6l-7 16z M59 59l7-16h6l-7 16z M70 59l7-16h6l-7 16z" fill="#61e6cd"/>
-  <text x="96" y="58" font-size="20" font-weight="bold" letter-spacing="3" fill="#61e6cd">LLM INFERENCE</text>
+  <text class="label" x="96" y="58" font-size="20" font-weight="bold" letter-spacing="3" fill="#61e6cd">LLM INFERENCE</text>
   <text x="44" y="130" font-size="64" font-weight="bold" letter-spacing="-2" fill="#f3f8ff">Ryn Wang</text>
-  <text x="48" y="176" font-size="19" fill="#bdcddd">AI4S <tspan fill="#61e6cd">&#x2022;</tspan> Fintech <tspan fill="#61e6cd">&#x2022;</tspan> Autonomous Driving</text>
+  <text x="48" y="176" font-size="19" fill="#bdcddd"><tspan class="label science">AI4S</tspan> &#x2022; <tspan class="label finance">Fintech</tspan> &#x2022; <tspan class="label driving">Autonomous Driving</tspan></text>
 
-  <g class="pair" color="#56e5cb">
-    <use xlink:href="#outer" opacity=".75"/>
-    <use class="signal" xlink:href="#outer"/>
-    <use xlink:href="#expert" x="660" y="38"/>
-    <use xlink:href="#expert" x="660" y="134"/>
+  <g class="scene">
+    <g class="pair" color="#56e5cb">
+      <use xlink:href="#outer" opacity=".75"/>
+      <use class="signal" xlink:href="#outer"/>
+      <use xlink:href="#expert" x="660" y="38"/>
+      <use xlink:href="#expert" x="660" y="134"/>
+    </g>
+    <g class="pair second" color="#b0a2ff">
+      <use xlink:href="#inner" opacity=".75"/>
+      <use class="signal" xlink:href="#inner"/>
+      <use xlink:href="#expert" x="660" y="86"/>
+      <use xlink:href="#expert" x="660" y="182"/>
+    </g>
+    <g fill="#122534" stroke="#b4c9dd" stroke-width="1.5">
+      <rect x="481" y="87" width="46" height="46" rx="11"/>
+      <circle cx="816" cy="110" r="23"/>
+    </g>
+    <path d="M492 110h6c7 0 5-9 12-9h5 M498 110c7 0 5 9 12 9h5 M824 101h-16l9 9-9 9h16"
+          fill="none" stroke="#e5f1ff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <g fill="#ddecff">
+      <rect x="410" y="104" width="12" height="12" rx="3"/>
+      <rect x="898" y="104" width="12" height="12" rx="3"/>
+    </g>
   </g>
-  <g class="pair second" color="#b0a2ff">
-    <use xlink:href="#inner" opacity=".75"/>
-    <use class="signal" xlink:href="#inner"/>
-    <use xlink:href="#expert" x="660" y="86"/>
-    <use xlink:href="#expert" x="660" y="182"/>
+
+  <g class="scene science" opacity="0" fill="none">
+    <g id="helix">
+      <g stroke="#7498b2" opacity=".6">
+        <use xlink:href="#bases" x="420" y="110"/>
+        <use xlink:href="#bases" x="540" y="110"/>
+        <use xlink:href="#bases" x="660" y="110"/>
+        <use xlink:href="#bases" x="780" y="110"/>
+      </g>
+      <use xlink:href="#strand" stroke="#61e6cd" stroke-width="5"/>
+      <use xlink:href="#strand" stroke="#b0a2ff" stroke-width="5" transform="translate(0 220) scale(1 -1)"/>
+    </g>
+    <g clip-path="url(#scan-window)">
+      <rect x="420" y="24" width="480" height="172" fill="#61e6cd" opacity=".12"/>
+      <use xlink:href="#helix" opacity=".95"/>
+    </g>
+    <path class="scan" d="M660 24V196" stroke="#eeffff" stroke-width="2"/>
   </g>
-  <g fill="#122534" stroke="#b4c9dd" stroke-width="1.5">
-    <rect x="481" y="87" width="46" height="46" rx="11"/>
-    <circle cx="816" cy="110" r="23"/>
+
+  <g class="scene finance" opacity="0" fill="none">
+    <path d="M420 55H900 M420 110H900 M420 165H900" stroke="#455870" stroke-dasharray="4 6"/>
+    <g stroke="#61e6cd">
+      <path stroke-width="2" d="M432 130v55 M456 110v56 M504 99v65 M528 68v62 M600 96v58 M624 79v48 M648 45v60 M720 80v61 M768 75v63 M792 53v54 M840 48v62 M864 19v57"/>
+      <path stroke-width="13" d="M432 143v29 M456 121v22 M504 110v30 M528 83v27 M600 110v29 M624 89v21 M648 61v28 M720 96v29 M768 88v34 M792 69v19 M840 59v34 M864 32v27"/>
+    </g>
+    <g stroke="#b0a2ff">
+      <path stroke-width="2" d="M480 111v45 M552 65v60 M576 94v71 M672 44v63 M696 74v66 M744 79v62 M816 55v54 M888 22v55"/>
+      <path stroke-width="13" d="M480 121v19 M552 83v24 M576 107v32 M672 61v28 M696 89v36 M744 96v26 M816 69v24 M888 32v28"/>
+    </g>
+    <path class="trend" stroke="#efffff" stroke-width="3" stroke-dasharray="640"
+          d="M420 184C470 179 500 115 532 117S574 163 614 135S651 84 683 105S723 161 762 136S800 117 832 114S868 75 900 71"/>
   </g>
-  <path d="M492 110h6c7 0 5-9 12-9h5 M498 110c7 0 5 9 12 9h5 M824 101h-16l9 9-9 9h16"
-        fill="none" stroke="#e5f1ff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
-  <g fill="#ddecff">
-    <rect x="410" y="104" width="12" height="12" rx="3"/>
-    <rect x="898" y="104" width="12" height="12" rx="3"/>
+
+  <g class="scene driving" opacity="0" fill="none">
+    <path d="M444 0V220 M876 0V220" stroke="#61778e" stroke-width="3"/>
+    <path class="lanes" d="M588 0V220 M732 0V220" stroke="#bdcddd" stroke-width="3" stroke-dasharray="24 24"/>
+    <path d="M660 155V0" stroke="#61e6cd" stroke-width="5" opacity=".6"/>
+    <g transform="translate(660 155)" stroke="#61e6cd" stroke-width="2">
+      <path class="pulse" d="M-180 -46Q0 -216 180 -46"/>
+      <path class="pulse echo" d="M-180 -46Q0 -216 180 -46"/>
+    </g>
+    <use xlink:href="#tracked" x="516" y="73"/>
+    <use xlink:href="#tracked" x="804" y="117"/>
+    <use xlink:href="#car" x="660" y="155" color="#61e6cd"/>
   </g>
 </svg>
