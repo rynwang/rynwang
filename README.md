@@ -1,6 +1,6 @@
-![Ryn Wang — CUDA kernels and LLM serving. A router sends each token to two of four experts and combines their outputs.](./moe.svg)
+![Ryn Wang — LLM inference. A router sends each token to two of four experts and combines their outputs.](./moe.svg)
 
-I'm based in Shanghai and work on high-performance AI inference. I'm also interested in fintech and autonomous driving.
+I'm based in Shanghai and work on high-performance LLM inference. I'm also interested in AI for science (AI4S), fintech, and autonomous driving.
 
 #### Selected contributions
 

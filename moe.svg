@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
      width="960" height="220" viewBox="0 0 960 220" role="img" aria-labelledby="title desc">
-  <title id="title">Ryn Wang: CUDA kernels and LLM serving</title>
+  <title id="title">Ryn Wang: LLM inference, AI4S, fintech, and autonomous driving</title>
   <desc id="desc">Top-2 mixture-of-experts routing. Each token visits two of four experts before the outputs are combined.</desc>
   <style>
     text { font-family: "Helvetica Neue", Arial, sans-serif }
@@ -51,9 +51,9 @@
   <rect width="960" height="220" rx="16" fill="url(#bg)"/>
   <rect x="376" width="584" height="220" rx="16" fill="url(#dots)"/>
   <path d="M48 59l7-16h6l-7 16z M59 59l7-16h6l-7 16z M70 59l7-16h6l-7 16z" fill="#61e6cd"/>
-  <text x="96" y="57" font-size="16" font-weight="bold" letter-spacing="3" fill="#61e6cd">AI INFERENCE</text>
+  <text x="96" y="58" font-size="20" font-weight="bold" letter-spacing="3" fill="#61e6cd">LLM INFERENCE</text>
   <text x="44" y="130" font-size="64" font-weight="bold" letter-spacing="-2" fill="#f3f8ff">Ryn Wang</text>
-  <text x="48" y="176" font-size="23" fill="#bdcddd">CUDA kernels &amp; LLM serving</text>
+  <text x="48" y="176" font-size="19" fill="#bdcddd">AI4S <tspan fill="#61e6cd">&#x2022;</tspan> Fintech <tspan fill="#61e6cd">&#x2022;</tspan> Autonomous Driving</text>
 
   <g class="pair" color="#56e5cb">
     <use xlink:href="#outer" opacity=".75"/>
