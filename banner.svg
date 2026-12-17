@@ -1,169 +1,183 @@
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
-     width="960" height="220" viewBox="0 0 960 220" role="img" aria-labelledby="title desc">
-  <title id="title">Ryn Wang: LLM inference, AI4S, fintech, and autonomous driving</title>
-  <desc id="desc">MoE routing, a DNA double helix, a candlestick chart, and a car tracking nearby vehicles.</desc>
+     width="1080" height="300" viewBox="0 0 1080 300" role="img" aria-labelledby="title desc">
+  <title id="title">Ryn Wang in Shanghai</title>
+  <desc id="desc">Sunset over the Huangpu River. Four animated sketches represent LLM inference, AI for science, fintech, and autonomous driving.</desc>
   <style>
-    text { font-family: "Helvetica Neue", Arial, sans-serif }
-    .pair { stroke: currentColor; fill: none; stroke-width: 2 }
-    .signal { stroke: #efffff; stroke-width: 5; stroke-linecap: round;
-              stroke-dasharray: 3 104; stroke-dashoffset: -26 }
-    .second { opacity: .32 }
-    @keyframes select {
-      0%, 44%, 100% { opacity: 1 }
-      50%, 94% { opacity: .32 }
+    .topic { font: 26px "Helvetica Neue", Arial, sans-serif; fill: #ffe2c3 }
+    .ink { fill: none; stroke: #ffbb88; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round }
+    @keyframes show {
+      0%, 21%, 100% { opacity: 1 }
+      24%, 97% { opacity: 0 }
     }
-    @keyframes travel {
-      0% { stroke-dashoffset: 4 }
-      45%, 100% { stroke-dashoffset: -101 }
-    }
-    @keyframes scene {
-      0%, 23%, 100% { opacity: 1 }
-      25%, 98% { opacity: 0 }
-    }
-    @keyframes highlight {
-      0%, 23%, 100% { fill: #61e6cd }
-      25%, 98% { fill: #bdcddd }
-    }
-    @keyframes scan { from { transform: translateX(-240px) } to { transform: translateX(240px) } }
-    @keyframes draw { from { stroke-dashoffset: 640 } 85%, 100% { stroke-dashoffset: 0 } }
-    @keyframes drive { to { stroke-dashoffset: -48 } }
-    @keyframes sense {
-      from { transform: scale(.3); opacity: 1 }
-      to { transform: scale(1); opacity: 0 }
-    }
+    @keyframes flow { to { stroke-dashoffset: -84 } }
+    @keyframes scan { to { transform: translateX(74px) } }
+    @keyframes draw { from { stroke-dashoffset: 130 } to { stroke-dashoffset: 0 } }
+    @keyframes drive { to { stroke-dashoffset: -12 } }
+    @keyframes shimmer { to { opacity: .35 } }
+    @keyframes ripple { to { transform: translateX(9px) } }
     @media (prefers-reduced-motion: no-preference) {
-      .scene { animation: scene 24s linear infinite }
-      .label { animation: highlight 24s linear infinite }
+      .topic { animation: show 24s ease-in-out infinite }
       .science { animation-delay: -18s }
       .finance { animation-delay: -12s }
       .driving { animation-delay: -6s }
-      .pair { animation: select 6s linear infinite }
-      .signal { animation: travel 6s linear infinite }
-      .second, .second .signal { animation-delay: -3s }
-      /* Start at the beginning of the 2% crossfade, while the scene is invisible. */
-      .scan { animation: scan 6s linear -.48s infinite }
-      .trend { animation: draw 6s ease-in-out -.48s infinite }
-      .lanes { animation: drive .75s linear infinite }
-      .pulse { animation: sense 2s ease-out infinite }
-      .echo { animation-delay: -1s }
+      .flow { animation: flow 2s linear infinite }
+      .scan { animation: scan 3s ease-in-out infinite alternate }
+      .draw { animation: draw 3s ease-in-out infinite alternate }
+      .lanes { animation: drive .7s linear infinite }
+      .glints { animation: shimmer 2.8s ease-in-out infinite alternate }
+      .ripple { animation: ripple 4s ease-in-out infinite alternate }
     }
   </style>
   <defs>
-    <linearGradient id="bg" x2="1" y2=".35">
-      <stop stop-color="#0a101c"/>
-      <stop offset=".65" stop-color="#102430"/>
-      <stop offset="1" stop-color="#121829"/>
+    <linearGradient id="sky" x2="0" y2="1">
+      <stop stop-color="#191c45"/>
+      <stop offset=".35" stop-color="#484780"/>
+      <stop offset=".63" stop-color="#ad6f98"/>
+      <stop offset=".82" stop-color="#ffac85"/>
+      <stop offset="1" stop-color="#ffd48e"/>
     </linearGradient>
-    <pattern id="dots" width="16" height="16" patternUnits="userSpaceOnUse">
-      <circle cx="8" cy="8" r="1" fill="#90b0d4" opacity=".16"/>
+    <radialGradient id="haze">
+      <stop stop-color="#ffda93"/>
+      <stop offset=".44" stop-color="#ff9a71" stop-opacity=".8"/>
+      <stop offset="1" stop-color="#ff8169" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="sun" x2="0" y2="1">
+      <stop stop-color="#fff3c7"/>
+      <stop offset="1" stop-color="#ffae72"/>
+    </linearGradient>
+    <linearGradient id="glass" x2=".85" y2=".25">
+      <stop stop-color="#ef9987"/>
+      <stop offset=".32" stop-color="#98648c"/>
+      <stop offset=".62" stop-color="#564375"/>
+      <stop offset="1" stop-color="#302f59"/>
+    </linearGradient>
+    <linearGradient id="water" x2="0" y2="1">
+      <stop stop-color="#725080"/>
+      <stop offset="1" stop-color="#191e44"/>
+    </linearGradient>
+    <linearGradient id="dusk">
+      <stop stop-color="#0f142e"/>
+      <stop offset=".35" stop-color="#151932" stop-opacity=".94"/>
+      <stop offset=".58" stop-color="#1d1f45" stop-opacity="0"/>
+    </linearGradient>
+    <pattern id="windows" width="13" height="17" patternUnits="userSpaceOnUse">
+      <path d="M1 2h4 M8 2h3 M1 7h3 M8 13h4" stroke="#ffcb91" stroke-width="1.6"/>
     </pattern>
-    <g id="expert">
-      <rect x="-38" y="-16" width="76" height="32" rx="7" fill="#101f2c" stroke-width="1.5"/>
-      <g stroke-width="5" stroke-dasharray="5 3">
-        <path d="M-26 -4h21 M-26 4h21"/>
-        <path d="M5 -4h21 M5 4h21" opacity=".55"/>
-      </g>
+    <pattern id="floors" width="4" height="6" patternUnits="userSpaceOnUse">
+      <path d="M0 1h4" stroke="#ffca9d" opacity=".65"/>
+    </pattern>
+    <path id="star" d="M0 -10Q1 -1 8 0Q1 1 0 10Q-1 1 -8 0Q-1 -1 0 -10" fill="#ffddac"/>
+    <path id="blocks" d="M0 0v-38h12v-14h8v14h11v21h6v-45h19v31h6v-15h19v30h7v-24h13v-9h7v9h6v19h12v-52h6v-5h7v5h8v73Z"/>
+    <g id="pearl">
+      <circle r="15" fill="#392e5a"/>
+      <path d="M-14 -5A15 15 0 0 1 14 -5Q0 -9 -14 -5" fill="#a76381"/>
+      <path d="M-15 -1Q0 -4 15 -1 M-13 6Q0 3 13 6" fill="none" stroke="#ffad83" stroke-width="1.5"/>
     </g>
-    <g id="outer">
-      <path pathLength="100" d="M416 110H504C566 110 556 38 622 38H698C764 38 754 110 816 110H904"/>
-      <path pathLength="100" d="M416 110H504C566 110 556 134 622 134H698C764 134 754 110 816 110H904"/>
-    </g>
-    <g id="inner">
-      <path pathLength="100" d="M416 110H504C566 110 556 86 622 86H698C764 86 754 110 816 110H904"/>
-      <path pathLength="100" d="M416 110H504C566 110 556 182 622 182H698C764 182 754 110 816 110H904"/>
-    </g>
-    <g id="bases" stroke-width="5" stroke-linecap="round">
-      <path d="M15 -29V29 M30 -51V51 M45 -64V64 M60 -69V69 M75 -64V64 M90 -51V51 M105 -29V29"/>
-    </g>
-    <path id="strand" d="M420 110C460 14 500 14 540 110S620 206 660 110S740 14 780 110S860 206 900 110"/>
-    <clipPath id="scan-window">
-      <rect class="scan" x="609" y="24" width="102" height="172" rx="10"/>
-    </clipPath>
-    <g id="car" stroke="currentColor" stroke-width="1.5">
-      <rect x="-18" y="-32" width="36" height="64" rx="10" fill="#13283a"/>
-      <path d="M-14 -19Q0 -24 14 -19L11 -9H-11Z M-11 13H11L14 21Q0 24 -14 21Z" fill="currentColor" opacity=".65"/>
-      <path d="M-14 -26h7 M7 -26h7 M-14 26h7 M7 26h7" stroke-width="3"/>
-    </g>
-    <g id="tracked" color="#b0a2ff">
-      <use xlink:href="#car"/>
-      <path d="M-27 -28v-12h12 M15 -40h12v12 M27 28v12h-12 M-15 40h-12v-12" stroke="currentColor" stroke-width="2" fill="none"/>
-    </g>
+    <path id="spire" d="M873 237Q891 136 883 45Q906 30 923 42Q917 122 950 237Z"/>
+    <path id="routes" d="M0 0H11C26 0 20 -16 37 -16S48 0 63 0H74 M0 0H11C26 0 20 16 37 16S48 0 63 0H74"/>
+    <clipPath id="frame"><rect width="1080" height="300" rx="18"/></clipPath>
   </defs>
 
-  <rect width="960" height="220" rx="16" fill="url(#bg)"/>
-  <rect x="376" width="584" height="220" rx="16" fill="url(#dots)"/>
-  <path d="M48 59l7-16h6l-7 16z M59 59l7-16h6l-7 16z M70 59l7-16h6l-7 16z" fill="#61e6cd"/>
-  <text class="label" x="96" y="58" font-size="20" font-weight="bold" letter-spacing="3" fill="#61e6cd">LLM INFERENCE</text>
-  <text x="44" y="130" font-size="64" font-weight="bold" letter-spacing="-2" fill="#f3f8ff">Ryn Wang</text>
-  <text x="48" y="176" font-size="19" fill="#bdcddd"><tspan class="label science">AI4S</tspan> &#x2022; <tspan class="label finance">Fintech</tspan> &#x2022; <tspan class="label driving">Autonomous Driving</tspan></text>
+  <g clip-path="url(#frame)">
+    <rect width="1080" height="240" fill="url(#sky)"/>
+    <ellipse cx="742" cy="175" rx="343" ry="196" fill="url(#haze)"/>
+    <circle cx="723" cy="143" r="67" fill="url(#sun)"/>
+    <g fill="#ffb49b">
+      <path opacity=".32" d="M310 94l178 -7 31 -5 46 2 44 -1 -59 5 -52 1Z M803 67l137 -5 44 -7 110 -2v6Z"/>
+      <path opacity=".54" d="M455 143l71 -8 119 -3 58 3 -114 3Z M703 160l81 -6 57 1 81 -6 -51 10Z M917 122l99 -10 64 1v6Z"/>
+      <path opacity=".75" d="M365 166l217 -7 50 -4 79 3 -173 7Z M781 174l299 -19v16Z"/>
+    </g>
+    <g class="glints" fill="#ffe8c4">
+      <use xlink:href="#star" transform="translate(547 54) scale(.65)"/>
+      <use xlink:href="#star" transform="translate(982 36) scale(.45)"/>
+      <use xlink:href="#star" transform="translate(773 40) scale(.36)"/>
+      <path d="M427 35h.1 M493 80h.1 M581 31h.1 M677 57h.1 M691 21h.1 M859 68h.1 M939 22h.1 M1041 73h.1" stroke="#fff3da" stroke-width="2.5" stroke-linecap="round"/>
+    </g>
+    <path d="M464 117l94 -41 -32 16Z M782 51l62 -26 -25 12Z" fill="#ffd9c1" opacity=".65"/>
 
-  <g class="scene">
-    <g class="pair" color="#56e5cb">
-      <use xlink:href="#outer" opacity=".75"/>
-      <use class="signal" xlink:href="#outer"/>
-      <use xlink:href="#expert" x="660" y="38"/>
-      <use xlink:href="#expert" x="660" y="134"/>
+    <!-- The Bund, looking across the river toward Lujiazui. -->
+    <g fill="#925879" opacity=".73">
+      <use xlink:href="#blocks" transform="translate(383 239) scale(1.2 1.05)"/>
+      <use xlink:href="#blocks" transform="translate(710 239) scale(-1.1 1.3)"/>
+      <use xlink:href="#blocks" transform="translate(694 239) scale(1.5 .9)"/>
+      <use xlink:href="#blocks" transform="translate(914 239) scale(1.2 1.6)"/>
     </g>
-    <g class="pair second" color="#b0a2ff">
-      <use xlink:href="#inner" opacity=".75"/>
-      <use class="signal" xlink:href="#inner"/>
-      <use xlink:href="#expert" x="660" y="86"/>
-      <use xlink:href="#expert" x="660" y="182"/>
+    <g transform="translate(618 0)">
+      <path d="M0 34V104 M-4 102V199L-26 236 M4 102V199L26 236 M0 180V236" fill="none" stroke="#382b52" stroke-width="5"/>
+      <path d="M0 18V56" stroke="#ffb697" stroke-width="1.6"/>
+      <circle class="glints" cy="18" r="2.3" fill="#ffbd93"/>
+      <use xlink:href="#pearl" transform="translate(0 59) scale(.37)"/>
+      <use xlink:href="#pearl" y="104"/>
+      <path d="M-8 135H8 M-8 149H8 M-8 163H8" stroke="#49345d" stroke-width="6"/>
+      <use xlink:href="#pearl" transform="translate(0 193) scale(1.55)"/>
     </g>
-    <g fill="#122534" stroke="#b4c9dd" stroke-width="1.5">
-      <rect x="481" y="87" width="46" height="46" rx="11"/>
-      <circle cx="816" cy="110" r="23"/>
+    <path fill="#503760" d="M749 232V167h6v-16h4v-14h5v-12h5v-11h4V97h2v17h4v11h4v12h5v14h5v16h5v65Z"/>
+    <path fill="url(#floors)" d="M752 219v-50h6v-16h5v-14h4v-11h6v91Z"/>
+    <path fill="#342c55" fill-rule="evenodd" d="M799 235l16 -155h39l8 155Z M821 87l2 20h21l5 -20Z"/>
+    <path d="M815 80l8 27 -9 128h-15Z" fill="url(#glass)"/>
+    <path d="M824 110h19l-22 125h-6Z" fill="url(#floors)" opacity=".65"/>
+    <use xlink:href="#spire" fill="url(#glass)"/>
+    <use xlink:href="#spire" fill="url(#floors)" opacity=".54"/>
+    <path d="M923 42Q883 56 890 237H873Q891 136 883 45Q906 30 923 42" fill="#322b55" opacity=".8"/>
+    <path d="M923 42Q881 63 893 237 M883 45Q906 30 923 42" fill="none" stroke="#ffbd97" stroke-width="1.6"/>
+    <g fill="#342d56">
+      <use xlink:href="#blocks" transform="translate(437 239) scale(1 1.15)"/>
+      <use xlink:href="#blocks" transform="translate(753 239) scale(-.78 .81)"/>
+      <use xlink:href="#blocks" transform="translate(743 239) scale(1.13 .66)"/>
+      <use xlink:href="#blocks" transform="translate(1090 239) scale(-1 1.43)"/>
     </g>
-    <path d="M492 110h6c7 0 5-9 12-9h5 M498 110c7 0 5 9 12 9h5 M824 101h-16l9 9-9 9h16"
-          fill="none" stroke="#e5f1ff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
-    <g fill="#ddecff">
-      <rect x="410" y="104" width="12" height="12" rx="3"/>
-      <rect x="898" y="104" width="12" height="12" rx="3"/>
-    </g>
-  </g>
+    <path id="quay" fill="#1c1d40" d="M435 240v-40h30v-23h35v46h13v-29h22v13h26v16h16v-9h21v18h48v-13h15v-24h29v20h20v-9h25v22h40v-13h19v8h31v-25h30v12h18v-27h26v41h24v-29h36v9h24v-45h28v65h25v-27h36v-16h18v59Z"/>
+    <path fill="url(#windows)" opacity=".57" d="M468 183h29v43h-29Z M516 196h16v32h-16Z M664 198h23v29h-23Z M712 208h20v14h-20Z M828 201h22v27h-22Z M876 185h18v39h-18Z M926 198h27v26h-27Z M985 162h24v64h-24Z M1040 201h24v28h-24Z"/>
+    <path d="M406 236H1080" stroke="#ffb37a" stroke-width="3" stroke-dasharray="33 6 3 6 11 4 6 14"/>
 
-  <g class="scene science" opacity="0" fill="none">
-    <g id="helix">
-      <g stroke="#7498b2" opacity=".6">
-        <use xlink:href="#bases" x="420" y="110"/>
-        <use xlink:href="#bases" x="540" y="110"/>
-        <use xlink:href="#bases" x="660" y="110"/>
-        <use xlink:href="#bases" x="780" y="110"/>
+    <rect y="239" width="1080" height="61" fill="url(#water)"/>
+    <use xlink:href="#quay" transform="translate(0 481) scale(1 -1)" opacity=".58"/>
+    <path d="M470 249H1080 M432 273h110l30 -2h167l-80 3Z M819 293l222 -5h39" stroke="#ac7a9a" fill="none" opacity=".6"/>
+    <g class="ripple" fill="none" stroke-linecap="round">
+      <path stroke="#ee9c89" stroke-width="2" d="M505 251h34 M589 244h39 M697 246h68 M679 255h37 M728 258h39 M702 265h44 M686 270h29 M729 275h14 M703 283h33 M811 246h27 M887 251h54 M971 258h41 M1048 246h22"/>
+      <path stroke="#ffdc94" stroke-width="3" d="M605 250h15 M616 258h10 M689 245h34 M703 251h43 M720 259h-12 M726 268h8 M704 276h13 M812 253h9 M898 246h21 M908 259h15 M997 249h10"/>
+    </g>
+    <rect width="1080" height="300" fill="url(#dusk)"/>
+
+    <text x="61" y="145" font-family="Georgia, 'Times New Roman', serif" font-size="88" letter-spacing="-3" fill="#fff4df">Ryn <tspan font-style="italic">Wang</tspan></text>
+    <use xlink:href="#star" transform="translate(476 71) scale(1.55)"/>
+    <use xlink:href="#star" transform="translate(492 56) scale(.63)"/>
+
+    <g transform="translate(68 211)">
+      <g class="topic">
+        <text x="100" y="9">LLM inference</text>
+        <g class="ink">
+          <use xlink:href="#routes" opacity=".62"/>
+          <use class="flow" xlink:href="#routes" stroke="#fff4df" stroke-width="4" stroke-dasharray="4 80"/>
+          <path d="M11 0H63" opacity=".45"/>
+          <circle cx="37" cy="-16" r="4" fill="#ffbb88"/>
+          <circle cx="37" r="4"/>
+          <circle cx="37" cy="16" r="4" fill="#ffbb88"/>
+        </g>
       </g>
-      <use xlink:href="#strand" stroke="#61e6cd" stroke-width="5"/>
-      <use xlink:href="#strand" stroke="#b0a2ff" stroke-width="5" transform="translate(0 220) scale(1 -1)"/>
+      <g class="topic science" opacity="0">
+        <text x="100" y="9">AI for science</text>
+        <g class="ink">
+          <path d="M0 0Q18 -34 37 0T74 0 M0 0Q18 34 37 0T74 0"/>
+          <path d="M10 -13V13 M19 -17V17 M28 -12V12 M46 -12V12 M55 -17V17 M64 -13V13" opacity=".55"/>
+          <path class="scan" d="M0 -20V20" stroke="#fff4df"/>
+        </g>
+      </g>
+      <g class="topic finance" opacity="0">
+        <text x="100" y="9">Fintech</text>
+        <g class="ink">
+          <path d="M4 7v12 M17 -8v21 M30 -4v21 M43 -14V7 M56 -11V3 M69 -22V-6" stroke-width="6" opacity=".55"/>
+          <path class="draw" d="M0 13L17 1 30 8 43 -5 56 -2 74 -20" stroke="#fff4df" stroke-dasharray="130"/>
+        </g>
+      </g>
+      <g class="topic driving" opacity="0">
+        <text x="100" y="9">Autonomous driving</text>
+        <g class="ink">
+          <path class="lanes" d="M25 -21L6 21 M49 -21L68 21" stroke-dasharray="6 6"/>
+          <rect x="29" y="-2" width="16" height="23" rx="5"/>
+          <path d="M33 5H41 M29 -8Q37 -14 45 -8 M25 -14Q37 -23 49 -14" stroke="#fff4df"/>
+        </g>
+      </g>
     </g>
-    <g clip-path="url(#scan-window)">
-      <rect x="420" y="24" width="480" height="172" fill="#61e6cd" opacity=".12"/>
-      <use xlink:href="#helix" opacity=".95"/>
-    </g>
-    <path class="scan" d="M660 24V196" stroke="#eeffff" stroke-width="2"/>
-  </g>
-
-  <g class="scene finance" opacity="0" fill="none">
-    <path d="M420 55H900 M420 110H900 M420 165H900" stroke="#455870" stroke-dasharray="4 6"/>
-    <g stroke="#61e6cd">
-      <path stroke-width="2" d="M432 130v55 M456 110v56 M504 99v65 M528 68v62 M600 96v58 M624 79v48 M648 45v60 M720 80v61 M768 75v63 M792 53v54 M840 48v62 M864 19v57"/>
-      <path stroke-width="13" d="M432 143v29 M456 121v22 M504 110v30 M528 83v27 M600 110v29 M624 89v21 M648 61v28 M720 96v29 M768 88v34 M792 69v19 M840 59v34 M864 32v27"/>
-    </g>
-    <g stroke="#b0a2ff">
-      <path stroke-width="2" d="M480 111v45 M552 65v60 M576 94v71 M672 44v63 M696 74v66 M744 79v62 M816 55v54 M888 22v55"/>
-      <path stroke-width="13" d="M480 121v19 M552 83v24 M576 107v32 M672 61v28 M696 89v36 M744 96v26 M816 69v24 M888 32v28"/>
-    </g>
-    <path class="trend" stroke="#efffff" stroke-width="3" stroke-dasharray="640"
-          d="M420 184C470 179 500 115 532 117S574 163 614 135S651 84 683 105S723 161 762 136S800 117 832 114S868 75 900 71"/>
-  </g>
-
-  <g class="scene driving" opacity="0" fill="none">
-    <path d="M444 0V220 M876 0V220" stroke="#61778e" stroke-width="3"/>
-    <path class="lanes" d="M588 0V220 M732 0V220" stroke="#bdcddd" stroke-width="3" stroke-dasharray="24 24"/>
-    <path d="M660 155V0" stroke="#61e6cd" stroke-width="5" opacity=".6"/>
-    <g transform="translate(660 155)" stroke="#61e6cd" stroke-width="2">
-      <path class="pulse" d="M-180 -46Q0 -216 180 -46"/>
-      <path class="pulse echo" d="M-180 -46Q0 -216 180 -46"/>
-    </g>
-    <use xlink:href="#tracked" x="516" y="73"/>
-    <use xlink:href="#tracked" x="804" y="117"/>
-    <use xlink:href="#car" x="660" y="155" color="#61e6cd"/>
   </g>
 </svg>
