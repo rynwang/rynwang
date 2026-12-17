@@ -37,7 +37,29 @@
       0%, 100% { transform: translateY(-2.5px) }
       50% { transform: translateY(2.5px) }
     }
+    @keyframes sky-center {
+      33.333% { stop-color: #483d73 }
+      66.667% { stop-color: #20505e }
+    }
+    @keyframes sky-mid {
+      33.333% { stop-color: #28244c }
+      66.667% { stop-color: #113344 }
+    }
+    @keyframes sky-edge {
+      33.333% { stop-color: #110f28 }
+      66.667% { stop-color: #081a26 }
+    }
+    @keyframes wave-drift {
+      from { transform: translateX(0) }
+      to { transform: translateX(-960px) }
+    }
     @media (prefers-reduced-motion: no-preference) {
+      #ryn-twilight stop:nth-child(1) { animation: sky-center 90s ease-in-out infinite }
+      #ryn-twilight stop:nth-child(2) { animation: sky-mid 90s ease-in-out infinite }
+      #ryn-twilight stop:nth-child(3) { animation: sky-edge 90s ease-in-out infinite }
+      #wave-far { animation: wave-drift 40s linear infinite }
+      #wave-mid { animation: wave-drift 28s linear infinite reverse }
+      #wave-near { animation: wave-drift 20s linear infinite }
       #shanghai { animation: skyline-drift 16s ease-in-out infinite }
       #name { animation: name-float 7s cubic-bezier(.37, 0, .63, 1) infinite }
       .matrix use { animation: compute 3s ease-in-out infinite }
@@ -84,6 +106,11 @@
       <stop offset=".58" stop-color="#1a2947"/>
       <stop offset="1" stop-color="#0c1426"/>
     </radialGradient>
+    <clipPath id="wave-window"><rect width="960" height="288" rx="13"/></clipPath>
+    <linearGradient id="wave-light" x2="0" y2="1">
+      <stop stop-color="#91f2ff"/>
+      <stop offset=".8" stop-color="#859aff" stop-opacity="0"/>
+    </linearGradient>
     <linearGradient id="skyline" gradientUnits="userSpaceOnUse" x1="0" y1="26" x2="0" y2="224">
       <stop stop-color="#9de6dc"/>
       <stop offset=".46" stop-color="#76c8c7"/>
@@ -132,6 +159,14 @@
     </symbol>
   </defs>
   <rect width="960" height="288" rx="13" fill="url(#ryn-twilight)"/>
+  <g clip-path="url(#wave-window)" fill="url(#wave-light)">
+    <!-- Each wave repeats after one banner width, including its slope at the seam. -->
+    <path id="wave-far" opacity=".04" d="M0 188c180 -50 300 -50 480 0s300 50 480 0s300 -50 480 0s300 50 480 0V288H0Z"/>
+    <path id="wave-mid" opacity=".06" d="M0 204c166 0 200 42 370 42s236 -57 386 -57c89 0 110 15 204 15
+      c166 0 200 42 370 42s236 -57 386 -57c89 0 110 15 204 15V288H0Z"/>
+    <path id="wave-near" opacity=".08" d="M0 259c120 47 286 -64 489 -23s351 -24 471 23
+      c120 47 286 -64 489 -23s351 -24 471 23V288H0Z"/>
+  </g>
   <!-- Lujiazui, seen from the Bund. -->
   <g id="shanghai" opacity=".21" fill="url(#skyline)">
     <path opacity=".55" d="M250 218v-23h16v-15h14v-29h19v22h9v-42h16v-18h9v18h6v52h15v-19h38v-25h12v-24h16v47h11v-32h19v28h9v-45h17v19h10v-14h20v64h37v-40h23v-19h30v-20h20v28h11v-15h17v37h7v-14h20v32h10v-18h13v36h14V218Z"/>
