@@ -1,15 +1,15 @@
 ![Hi, I’m Ryn Wang — a GPU chip, a double helix, a candlestick chart, and a self-driving car surround my name.](./banner.svg)
 
-I'm based in Shanghai and work on high-performance LLM inference. I'm also interested in AI for science (AI4S), fintech, and autonomous driving.
+I'm a software engineer based in Shanghai, working on **high-performance LLM inference**. I enjoy making GPUs run faster, from Pascal to Blackwell.
 
-#### Selected contributions
+I'm also interested in AI for Science, fintech, and autonomous driving.
 
-- **[hpc-ops](https://github.com/Tencent/hpc-ops)** — SM120 fused MoE · [11–43% higher throughput](https://github.com/Tencent/hpc-ops/pull/109) on DeepSeek-V4-Flash
-- **[vLLM-Omni](https://github.com/vllm-project/vllm-omni)** — CUDA Graphs for Qwen2.5-Omni · [2.56× end-to-end speedup](https://github.com/vllm-project/vllm-omni/pull/9447)
-- **[llama.cpp](https://github.com/ggml-org/llama.cpp)** — Pascal DP4A kernels · [8–18% faster prefill](https://github.com/ggml-org/llama.cpp/pull/31352) on GTX 1080 Ti at pp512
-- **[OpenStereo](https://github.com/XiandaGuo/OpenStereo)** — TensorRT and CUDA Graphs · [~25–30% faster inference](https://github.com/XiandaGuo/OpenStereo/pull/214) on LightStereo-S
-- **[Trackers](https://github.com/roboflow/trackers)** — Batched Kalman updates · [31–42% higher CPU tracking throughput](https://github.com/roboflow/trackers/pull/657)
+#### Open source
 
-#### Also contributed to
+- **[hpc-ops](https://github.com/Tencent/hpc-ops)** — Optimized fused MoE kernels on Blackwell, improving DeepSeek-V4-Flash serving throughput by [11–43%](https://github.com/Tencent/hpc-ops/pull/109).
+- **[vLLM-Omni](https://github.com/vllm-project/vllm-omni)** — Accelerated Qwen2.5-Omni with CUDA Graphs, achieving a [2.56× end-to-end speedup](https://github.com/vllm-project/vllm-omni/pull/9447).
+- **[llama.cpp](https://github.com/ggml-org/llama.cpp)** — Tuned quantized CUDA kernels for Pascal GPUs, improving GTX 1080 Ti prefill throughput by [8–18%](https://github.com/ggml-org/llama.cpp/pull/31352).
+- **[OpenStereo](https://github.com/XiandaGuo/OpenStereo)** — Built the TensorRT deployment pipeline for real-time stereo matching.
+- **[Trackers](https://github.com/roboflow/trackers)** — Accelerated multi-object tracking with batched Kalman updates.
 
-[CVXPY](https://github.com/cvxpy/cvxpy) · [SymPy](https://github.com/sympy/sympy) · [RDKit](https://github.com/rdkit/rdkit) · [AnnData](https://github.com/scverse/anndata) · [PySCF](https://github.com/pyscf/pyscf)
+I've also contributed to [CVXPY](https://github.com/cvxpy/cvxpy), [SymPy](https://github.com/sympy/sympy), [RDKit](https://github.com/rdkit/rdkit), [AnnData](https://github.com/scverse/anndata) and [PySCF](https://github.com/pyscf/pyscf).
