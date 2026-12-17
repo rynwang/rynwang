@@ -29,7 +29,17 @@
       0%, 100% { transform: translateY(-4px) }
       50% { transform: translateY(4px) }
     }
+    @keyframes skyline-drift {
+      0%, 100% { transform: translateX(-4px) }
+      50% { transform: translateX(4px) }
+    }
+    @keyframes name-float {
+      0%, 100% { transform: translateY(-1.5px) }
+      50% { transform: translateY(1.5px) }
+    }
     @media (prefers-reduced-motion: no-preference) {
+      #shanghai { animation: skyline-drift 16s ease-in-out infinite }
+      #name { animation: name-float 8s ease-in-out infinite }
       .matrix use { animation: compute 3s ease-in-out infinite }
       .matrix use:nth-child(2) { animation-delay: -2.7s }
       .matrix use:nth-child(3) { animation-delay: -2.4s }
@@ -122,7 +132,7 @@
     </symbol>
   </defs>
   <rect width="960" height="288" rx="13" fill="url(#ryn-twilight)"/>
-  <!-- Lujiazui, seen from the Bund. Keep the skyline still behind the greeting. -->
+  <!-- Lujiazui, seen from the Bund. -->
   <g id="shanghai" opacity=".21" fill="url(#skyline)">
     <path opacity=".55" d="M250 218v-23h16v-15h14v-29h19v22h9v-42h16v-18h9v18h6v52h15v-19h38v-25h12v-24h16v47h11v-32h19v28h9v-45h17v19h10v-14h20v64h37v-40h23v-19h30v-20h20v28h11v-15h17v37h7v-14h20v32h10v-18h13v36h14V218Z"/>
     <!-- Oriental Pearl Tower -->
@@ -221,6 +231,6 @@
   <g fill="#4cd5bc"><circle cx="608" cy="239" r="5"/><circle cx="683" cy="141" r="3"/><circle cx="355" cy="255" r="4"/></g>
   <g text-anchor="middle" fill="#f7faf5">
     <text x="480" y="108" font-size="34" font-weight="600" letter-spacing="-.9">Hi, I’m</text>
-    <text x="480" y="182" font-size="78" font-weight="900" letter-spacing="-2.5">Ryn Wang</text>
+    <text id="name" x="480" y="182" font-size="78" font-weight="900" letter-spacing="-2.5">Ryn Wang</text>
   </g>
 </svg>
