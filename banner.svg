@@ -88,13 +88,28 @@
       <path d="M600 392L504.249 558L504.137 557.929C487.252 584.069 458.193 600 426.864 600H120L240 392H600Z" fill="#FAFAFA" />
       <path d="M240 392H0L199.602 46.0254C216.032 17.5463 246.411 3.25756e-05 279.29 0H466.154L240 392Z" fill="#FAFAFA" />
     </symbol>
-    <!-- rdkit/rdkit: Docs/Images/logo_plain.png -->
-    <symbol id="rdkit" viewBox="0 0 64 66">
-      <image width="64" height="66" xlink:href="data:image/png;base64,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"/>
+    <!-- Small-size adaptation of rdkit/rdkit: Docs/Images/logo_plain.inkscape.svg -->
+    <radialGradient id="rdkit-blue">
+      <stop stop-color="#f2f2ff"/>
+      <stop offset=".28" stop-color="#e4e4ff"/>
+      <stop offset="1" stop-color="#3333ff"/>
+    </radialGradient>
+    <symbol id="rdkit" viewBox="0 0 100 100">
+      <circle cx="50" cy="50" r="50" fill="url(#rdkit-blue)"/>
+      <g stroke="#080820" stroke-width="3.8" fill="none">
+        <path d="M15 61V39h6a6 6 0 0 1 0 12h-6m6 0 7 10"/>
+        <path d="M33 39h5q9 0 9 11t-9 11h-5Z"/>
+        <path d="M53 39v22m0-9 12-13M57 48l9 13M71 46v15M80 40v17q0 5 6 4M76 46h10"/>
+      </g>
+      <circle cx="71" cy="39.5" r="2.2" fill="#080820"/>
     </symbol>
-    <!-- cvxpy/cvxpy: doc/source/_static/favicon.ico -->
+    <!-- Vector tracing of cvxpy/cvxpy: doc/source/_static/favicon.ico -->
     <symbol id="cvxpy" viewBox="0 0 48 48">
-      <image width="48" height="48" xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAADAAAAAwCAMAAABg3Am1AAABgFBMVEX8/f0AAADP6fWQxuv///+v1/D+/v7s6fF1uOeJd7j////+/v7+/v7+/v7d8PjV1+r9/v6WicHh3Oyzp9DRyeJuV6d1ZrDLwt6jlMZjS6KozOjGvNuAv+mTg755dbia0vC9s9WBbbGdqddegMlSR6SZuN9+wOl9gr9bU6pfreW+4/RhiM1kTZ8AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAABEpfsXAAAAgHRSTlP+AP//DP/Q////LU6vjP7/a/////////////////////////////////////8AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAEsZGk4AAAKKSURBVHjanZbZgqsgDIYzMYoLLt207XTWsy/v/3wnJIjY2k7ncNEq5At/EgTgYd6IqOxqm3GzdVUSnY0/wNy87GwGUcvqim4AVM+sPdPRMkBUwXLL4lkmoLRwtdV0AVx17ycpzwDq4HYLsuA+e0fEQAUfN68KJPu+z7RLlmNnRgEY8zOsloCijXPlgBDA8ASAc2uMACgVoDC6ZSCZ2ydgivX4ZskBVE9AoQAG73MAKgeUGYw27TJgggHHDVoCFCVrHktwGUj8FKApUsBcAGkqXgJQE6giWAAaBZzOAFgCX2QPrJ2JB7Dh7haGYpLAmYWuUUCMii2kPII4hnlC2KwioKnAYgSsNoCnMSXuJ5c+EG3S10GmgHY4b3kEIL/0j5PDBmuNbZxy6BnwUUvMnNWD1C33PmwoUy5RHwwcU40X1e/2IJY5XADyt3vUMQwh7CVJaRIDOHW5Ya9J6+xcRIoYyGaa2r9ek6hyZTuYWBHUbo44sbtB45dp+WGjio5j6Tvoxii8pr2i6BUVUVJRKl2GsBNX8/bNSE1+c1/CK+/NTGVWgLKxFFq7QvLU8AxOuK6LJB3tefFRyCxKKl57pw711ey2zpOELFHx8vYfEISBHa+dPNWYnopZTuUD0k9URcnU20OLbIz8MuzMTJB8on4TkAkbGds/t+yeH4/9a8geNmET8NuMEOi0tM8F4K8cTb9yqTpN9rrNhJ1VUp9/f0nb/uef47cvX39g+pKHKk4bWdgqOZfI8rm9F0WxendPqes73yqpvDzajLnosvTf2/1dxHhowV1HnLOns1O0yj51KLpjt/7UsSuyrkxiS7p2deiyD+4BF5cTqubXDXv7cqJMWdXWuttPt3T9+Qd7qBglbPTlqAAAAABJRU5ErkJggg=="/>
+      <circle cx="24" cy="24" r="24" fill="#fff"/>
+      <g fill="none" stroke-width="1.65">
+        <path d="M7 15C7 44 30 47 31.5 13M41 15C41 44 18 47 16.5 13" stroke="#4da1d8"/>
+        <path d="M13.5 10C13.5 47 34.5 47 34.5 10" stroke="#3d2e88"/>
+      </g>
     </symbol>
     <!-- roboflow/trackers: docs/assets/logo-trackers-white.svg -->
     <symbol id="trackers" viewBox="0 0 218 198">
@@ -179,8 +194,8 @@
   <g class="accents">
     <use xlink:href="#vllm-omni" x="25" y="39" width="34" height="36"/>
     <use xlink:href="#llama-cpp" x="205" y="96" width="34" height="34"/>
-    <use xlink:href="#rdkit" x="44" y="151" width="40" height="41"/>
-    <use xlink:href="#cvxpy" x="689" y="70" width="38" height="38"/>
+    <use xlink:href="#rdkit" x="42" y="149" width="44" height="44"/>
+    <use xlink:href="#cvxpy" x="687" y="68" width="42" height="42"/>
     <use xlink:href="#trackers" x="883" y="168" width="50" height="46"/>
     <circle cx="244" cy="216" r="10" stroke="#ffc344"/>
     <path d="M881 238l24 15 -26 8Z" stroke="#4cd5bc"/>
