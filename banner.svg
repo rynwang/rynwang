@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
      id="ryn-confetti" width="960" height="288" viewBox="0 0 960 288" role="img" aria-labelledby="rc-title rc-desc">
   <title id="rc-title">Hi, I’m Ryn Wang</title>
-  <desc id="rc-desc">A GPU matrix, a double helix, candlesticks, and a self-driving car surround Ryn's name.</desc>
+  <desc id="rc-desc">Ryn's name over a faint Shanghai skyline, surrounded by a GPU matrix, a double helix, candlesticks, and a self-driving car.</desc>
   <style>
     #ryn-confetti {
       display:block; font-family:"Avenir Next","Helvetica Neue",Arial,sans-serif;
@@ -69,11 +69,33 @@
     <pattern id="rc-grid" width="13" height="13" patternUnits="userSpaceOnUse">
       <circle cx="4" cy="4" r="1.7" fill="#f7faf5" opacity=".21"/>
     </pattern>
+    <linearGradient id="skyline" gradientUnits="userSpaceOnUse" x1="0" y1="26" x2="0" y2="224">
+      <stop stop-color="#9de6dc"/>
+      <stop offset=".46" stop-color="#76c8c7"/>
+      <stop offset="1" stop-color="#498696"/>
+    </linearGradient>
     <clipPath id="helix-window"><rect x="-3" y="-24" width="129" height="48" rx="19"/></clipPath>
     <!-- Each half turn spans 41 units. The extra full turn keeps the loop seamless. -->
     <path id="rungs" d="M9 -12V12M20 -18V18M31 -13V13"/>
   </defs>
   <rect width="960" height="288" rx="13" fill="#142730"/>
+  <!-- Lujiazui, seen from the Bund. Keep the skyline still behind the greeting. -->
+  <g id="shanghai" opacity=".21" fill="url(#skyline)">
+    <path opacity=".55" d="M250 218v-23h16v-15h14v-29h19v22h9v-42h16v-18h9v18h6v52h15v-19h38v-25h12v-24h16v47h11v-32h19v28h9v-45h17v19h10v-14h20v64h37v-40h23v-19h30v-20h20v28h11v-15h17v37h7v-14h20v32h10v-18h13v36h14V218Z"/>
+    <!-- Oriental Pearl Tower -->
+    <path d="M353 218l8 -40v-70l-3 -9 6 -23 1 -44h2l1 44 6 23 -3 9v70l8 40h-7l-6 -32 -6 32Z"/>
+    <circle cx="366" cy="62" r="5"/>
+    <circle cx="366" cy="99" r="15"/>
+    <circle cx="366" cy="173" r="22"/>
+    <path d="M357 123h18v5h-18zM357 137h18v5h-18zM357 151h18v5h-18zM331 218l25 -46h6l-23 46zM401 218l-25 -46h-6l23 46z"/>
+    <!-- Jin Mao Tower, Shanghai World Financial Center and Shanghai Tower -->
+    <path d="M479 218v-84h4v-15h4v-12h4V96h4V85h3V73h2v12h3v11h4v11h4v12h4v15h4v84Z"/>
+    <path fill-rule="evenodd" d="M516 218l9 -155h33l8 155ZM531 70l3 19h15l3 -19Z"/>
+    <path d="M559 218Q580 121 570 44Q590 30 607 40Q598 122 627 218Z"/>
+    <path d="M606 40Q576 67 582 214" fill="none" stroke="#142730" stroke-width="2.5" opacity=".65"/>
+    <path d="M280 218v-11h16v-16h15v11h27v9h47v-10h13v-14h20v20h20v-11h13v14h21v-24h13v28h85v-13h36v-21h21v18h10v-9h19v18h23v11Z"/>
+    <path d="M254 218H706M326 223h68m14 0h31m84 0h110m-271 6h17m63 0h86m45 0h32m-170 6h35" fill="none" stroke="#75c3c9" stroke-width="2" opacity=".65"/>
+  </g>
   <use xlink:href="#rc-orbit"/>
   <use xlink:href="#rc-orbit" transform="translate(960 0) scale(-1 1)"/>
   <path fill="url(#rc-grid)" d="M19 136H91V219H19ZM869 147H943V223H869ZM226 41H279V80H226ZM679 210H737V252H679Z"/>
@@ -151,7 +173,7 @@
     <use xlink:href="#rc-glint" transform="translate(621 57) scale(.65)" color="#4cd5bc"/>
     <use xlink:href="#rc-glint" transform="translate(173 247) scale(.7)" color="#ff7065"/>
   </g>
-  <g fill="#598fff"><circle cx="97" cy="172" r="5"/><circle cx="889" cy="134" r="6"/><circle cx="373" cy="57" r="3"/></g>
+  <g fill="#598fff"><circle cx="97" cy="172" r="5"/><circle cx="889" cy="134" r="6"/><circle cx="392" cy="57" r="3"/></g>
   <g fill="#ff7065"><circle cx="191" cy="153" r="5"/><circle cx="745" cy="50" r="5"/><circle cx="267" cy="158" r="3"/></g>
   <g fill="#4cd5bc"><circle cx="608" cy="239" r="5"/><circle cx="683" cy="141" r="3"/><circle cx="355" cy="255" r="4"/></g>
   <g text-anchor="middle" fill="#f7faf5">
