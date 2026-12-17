@@ -66,6 +66,20 @@
       66.667% { stop-color: #71c4ee }
       83.333% { stop-color: #939aff }
     }
+    @keyframes midwater-light {
+      16.667% { stop-color: #ffbcae }
+      33.333% { stop-color: #87d3ff }
+      50%     { stop-color: #ffa0ad }
+      66.667% { stop-color: #99aaff }
+      83.333% { stop-color: #a58fed }
+    }
+    @keyframes nearwater-light {
+      16.667% { stop-color: #bfcaff }
+      33.333% { stop-color: #76f5ea }
+      50%     { stop-color: #d6b6ff }
+      66.667% { stop-color: #74e1e9 }
+      83.333% { stop-color: #73c8ff }
+    }
     @keyframes afterglow {
       16.667% { opacity: .66 }
       33.333% { opacity: .22 }
@@ -102,7 +116,9 @@
       #ryn-twilight stop:nth-child(1) { animation: sky-center 180s ease-in-out infinite }
       #ryn-twilight stop:nth-child(2) { animation: sky-mid 180s ease-in-out infinite }
       #ryn-twilight stop:nth-child(3) { animation: sky-edge 180s ease-in-out infinite }
-      #river-glow stop, #wave-light stop:first-child { animation: river-light 180s ease-in-out infinite }
+      #river-glow stop, #far-light stop:first-child { animation: river-light 180s ease-in-out infinite }
+      #mid-light stop:first-child { animation: midwater-light 180s ease-in-out infinite }
+      #near-light stop:first-child { animation: nearwater-light 180s ease-in-out infinite }
       #horizon { animation: afterglow 180s ease-in-out infinite }
       #skyline stop:first-child { animation: tower-tint 180s ease-in-out infinite }
       #skyline stop:last-child { animation: waterfront-tint 180s ease-in-out infinite }
@@ -164,9 +180,17 @@
       <stop offset="1" stop-color="#ffabc2" stop-opacity="0"/>
     </radialGradient>
     <clipPath id="wave-window"><rect width="960" height="288" rx="13"/></clipPath>
-    <linearGradient id="wave-light" x2="0" y2="1">
+    <linearGradient id="far-light" x2="0" y2="1">
       <stop stop-color="#ffabc2"/>
       <stop offset=".8" stop-color="#859aff" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="mid-light" x2="0" y2="1">
+      <stop stop-color="#d8baff"/>
+      <stop offset=".8" stop-color="#8586ef" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="near-light" x2="0" y2="1">
+      <stop stop-color="#9cdeff"/>
+      <stop offset=".8" stop-color="#68adfa" stop-opacity="0"/>
     </linearGradient>
     <linearGradient id="skyline" gradientUnits="userSpaceOnUse" x1="0" y1="26" x2="0" y2="224">
       <stop stop-color="#b4a5da"/>
@@ -223,12 +247,12 @@
           stroke="#c6cfff" stroke-width="1.4"/>
     <path d="M447 48l1 4 4 1-4 1-1 4-1-4-4-1 4-1zM645 105l.8 3 3 .8-3 .8-.8 3-.8-3-3-.8 3-.8z"/>
   </g>
-  <g clip-path="url(#wave-window)" fill="url(#wave-light)">
+  <g clip-path="url(#wave-window)">
     <!-- Each wave repeats after one banner width, including its slope at the seam. -->
-    <path id="wave-far" opacity=".04" d="M0 188c180 -50 300 -50 480 0s300 50 480 0s300 -50 480 0s300 50 480 0V288H0Z"/>
-    <path id="wave-mid" opacity=".06" d="M0 204c166 0 200 42 370 42s236 -57 386 -57c89 0 110 15 204 15
+    <path id="wave-far" fill="url(#far-light)" opacity=".06" d="M0 188c180 -50 300 -50 480 0s300 50 480 0s300 -50 480 0s300 50 480 0V288H0Z"/>
+    <path id="wave-mid" fill="url(#mid-light)" opacity=".10" d="M0 204c166 0 200 42 370 42s236 -57 386 -57c89 0 110 15 204 15
       c166 0 200 42 370 42s236 -57 386 -57c89 0 110 15 204 15V288H0Z"/>
-    <path id="wave-near" opacity=".08" d="M0 259c120 47 286 -64 489 -23s351 -24 471 23
+    <path id="wave-near" fill="url(#near-light)" opacity=".14" d="M0 259c120 47 286 -64 489 -23s351 -24 471 23
       c120 47 286 -64 489 -23s351 -24 471 23V288H0Z"/>
   </g>
   <!-- Lujiazui, seen from the Bund. -->
