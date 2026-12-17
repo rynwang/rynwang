@@ -1,4 +1,4 @@
-![Ryn Wang — Shanghai at sunset, with rotating illustrations of LLM inference, AI for science, fintech, and autonomous driving.](./banner.svg)
+![Hi, I’m Ryn Wang — a GPU chip, a double helix, a candlestick chart, and a self-driving car surround my name.](./banner.svg)
 
 I'm based in Shanghai and work on high-performance LLM inference. I'm also interested in AI for science (AI4S), fintech, and autonomous driving.
 
