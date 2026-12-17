@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
+     width="960" height="220" viewBox="0 0 960 220" role="img" aria-labelledby="title desc">
+  <title id="title">Ryn Wang: CUDA kernels and LLM serving</title>
+  <desc id="desc">Top-2 mixture-of-experts routing. Each token visits two of four experts before the outputs are combined.</desc>
+  <style>
+    text { font-family: "Helvetica Neue", Arial, sans-serif }
+    .pair { stroke: currentColor; fill: none; stroke-width: 2 }
+    .signal { stroke: #efffff; stroke-width: 5; stroke-linecap: round;
+              stroke-dasharray: 3 104; stroke-dashoffset: -26 }
+    .second { opacity: .32 }
+    @keyframes select {
+      0%, 44%, 100% { opacity: 1 }
+      50%, 94% { opacity: .32 }
+    }
+    @keyframes travel {
+      0% { stroke-dashoffset: 4 }
+      45%, 100% { stroke-dashoffset: -101 }
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      .pair { animation: select 6s linear infinite }
+      .signal { animation: travel 6s linear infinite }
+      .second, .second .signal { animation-delay: -3s }
+    }
+  </style>
+  <defs>
+    <linearGradient id="bg" x2="1" y2=".35">
+      <stop stop-color="#0a101c"/>
+      <stop offset=".65" stop-color="#102430"/>
+      <stop offset="1" stop-color="#121829"/>
+    </linearGradient>
+    <pattern id="dots" width="16" height="16" patternUnits="userSpaceOnUse">
+      <circle cx="8" cy="8" r="1" fill="#90b0d4" opacity=".16"/>
+    </pattern>
+    <g id="expert">
+      <rect x="-38" y="-16" width="76" height="32" rx="7" fill="#101f2c" stroke-width="1.5"/>
+      <g stroke-width="5" stroke-dasharray="5 3">
+        <path d="M-26 -4h21 M-26 4h21"/>
+        <path d="M5 -4h21 M5 4h21" opacity=".55"/>
+      </g>
+    </g>
+    <g id="outer">
+      <path pathLength="100" d="M416 110H504C566 110 556 38 622 38H698C764 38 754 110 816 110H904"/>
+      <path pathLength="100" d="M416 110H504C566 110 556 134 622 134H698C764 134 754 110 816 110H904"/>
+    </g>
+    <g id="inner">
+      <path pathLength="100" d="M416 110H504C566 110 556 86 622 86H698C764 86 754 110 816 110H904"/>
+      <path pathLength="100" d="M416 110H504C566 110 556 182 622 182H698C764 182 754 110 816 110H904"/>
+    </g>
+  </defs>
+
+  <rect width="960" height="220" rx="16" fill="url(#bg)"/>
+  <rect x="376" width="584" height="220" rx="16" fill="url(#dots)"/>
+  <path d="M48 59l7-16h6l-7 16z M59 59l7-16h6l-7 16z M70 59l7-16h6l-7 16z" fill="#61e6cd"/>
+  <text x="96" y="57" font-size="16" font-weight="bold" letter-spacing="3" fill="#61e6cd">AI INFERENCE</text>
+  <text x="44" y="130" font-size="64" font-weight="bold" letter-spacing="-2" fill="#f3f8ff">Ryn Wang</text>
+  <text x="48" y="176" font-size="23" fill="#bdcddd">CUDA kernels &amp; LLM serving</text>
+
+  <g class="pair" color="#56e5cb">
+    <use xlink:href="#outer" opacity=".75"/>
+    <use class="signal" xlink:href="#outer"/>
+    <use xlink:href="#expert" x="660" y="38"/>
+    <use xlink:href="#expert" x="660" y="134"/>
+  </g>
+  <g class="pair second" color="#b0a2ff">
+    <use xlink:href="#inner" opacity=".75"/>
+    <use class="signal" xlink:href="#inner"/>
+    <use xlink:href="#expert" x="660" y="86"/>
+    <use xlink:href="#expert" x="660" y="182"/>
+  </g>
+  <g fill="#122534" stroke="#b4c9dd" stroke-width="1.5">
+    <rect x="481" y="87" width="46" height="46" rx="11"/>
+    <circle cx="816" cy="110" r="23"/>
+  </g>
+  <path d="M492 110h6c7 0 5-9 12-9h5 M498 110c7 0 5 9 12 9h5 M824 101h-16l9 9-9 9h16"
+        fill="none" stroke="#e5f1ff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <g fill="#ddecff">
+    <rect x="410" y="104" width="12" height="12" rx="3"/>
+    <rect x="898" y="104" width="12" height="12" rx="3"/>
+  </g>
+</svg>
