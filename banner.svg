@@ -34,12 +34,12 @@
       50% { transform: translateX(4px) }
     }
     @keyframes name-float {
-      0%, 100% { transform: translateY(-1.5px) }
-      50% { transform: translateY(1.5px) }
+      0%, 100% { transform: translateY(-2.5px) }
+      50% { transform: translateY(2.5px) }
     }
     @media (prefers-reduced-motion: no-preference) {
       #shanghai { animation: skyline-drift 16s ease-in-out infinite }
-      #name { animation: name-float 8s ease-in-out infinite }
+      #name { animation: name-float 7s cubic-bezier(.37, 0, .63, 1) infinite }
       .matrix use { animation: compute 3s ease-in-out infinite }
       .matrix use:nth-child(2) { animation-delay: -2.7s }
       .matrix use:nth-child(3) { animation-delay: -2.4s }
@@ -231,6 +231,17 @@
   <g fill="#4cd5bc"><circle cx="608" cy="239" r="5"/><circle cx="683" cy="141" r="3"/><circle cx="355" cy="255" r="4"/></g>
   <g text-anchor="middle" fill="#f7faf5">
     <text x="480" y="108" font-size="34" font-weight="600" letter-spacing="-.9">Hi, I’m</text>
-    <text id="name" x="480" y="182" font-size="78" font-weight="900" letter-spacing="-2.5">Ryn Wang</text>
+    <!-- Avenir Next Heavy outlines avoid baseline snapping during subpixel motion. -->
+    <g id="name" role="img" aria-label="Ryn Wang">
+      <g transform="translate(285.445 182) scale(.078 -.078)">
+        <path transform="translate(0 0)" d="M66 708L371 708Q423 708 474.5 697.5Q526 687 566.5 660.5Q607 634 632 589.5Q657 545 657 478Q657 413 625 363.5Q593 314 533 287L713 0L439 0L303 253L296 253L296 0L66 0ZM294 409L341 409Q353 409 367.5 411Q382 413 394.5 419.5Q407 426 415.5 437.5Q424 449 424 468Q424 487 417 498Q410 509 399 514.5Q388 520 375 521.5Q362 523 351 523L294 523Z"/>
+        <path transform="translate(675.949 0)" d="M205 20L-8 526L248 526L326 249L330 249L399 526L646 526L430 -32Q411 -81 387 -119.5Q363 -158 331 -185Q299 -212 255.5 -226Q212 -240 154 -240Q136 -240 117 -238.5Q98 -237 80.5 -234.5Q63 -232 48 -229.5Q33 -227 23 -224L52 -34Q65 -39 83.5 -42.5Q102 -46 117 -46Q155 -46 173.5 -30.5Q192 -15 201 9Z"/>
+        <path transform="translate(1281.897 0)" d="M53 526L278 526L278 468L280 468Q300 497 339.5 518.5Q379 540 430 540Q485 540 521.5 520Q558 500 579.5 468.5Q601 437 609.5 398Q618 359 618 320L618 0L386 0L386 280Q386 320 373.5 336Q361 352 336 352Q313 352 298.5 333.5Q284 315 284 280L284 0L53 0Z"/>
+        <path transform="translate(2121.795 0)" d="M433 0L193 0L0 708L252 708L328 310L332 310L414 708L663 708L752 310L756 310L833 708L1077 708L880 0L640 0L540 400L536 400Z"/>
+        <path transform="translate(3130.744 0)" d="M334 218Q283 218 252 207Q221 196 221 166Q221 155 226 147.5Q231 140 239 135Q247 130 256.5 127.5Q266 125 274 125Q307 125 327 146Q347 167 347 200L347 218ZM332 334Q332 358 315.5 369.5Q299 381 272 381Q240 381 211.5 367.5Q183 354 161 336L46 450Q94 496 160 521Q226 546 296 546Q371 546 420 525Q469 504 497.5 467Q526 430 537.5 381Q549 332 549 277L549 0L340 0L340 42L338 42Q318 12 281 -1Q244 -14 209 -14Q178 -14 145.5 -5Q113 4 86.5 24Q60 44 43 76Q26 108 26 155Q26 210 54.5 244.5Q83 279 127 298.5Q171 318 225.5 325Q280 332 332 332Z"/>
+        <path transform="translate(3689.692 0)" d="M53 526L278 526L278 468L280 468Q300 497 339.5 518.5Q379 540 430 540Q485 540 521.5 520Q558 500 579.5 468.5Q601 437 609.5 398Q618 359 618 320L618 0L386 0L386 280Q386 320 373.5 336Q361 352 336 352Q313 352 298.5 333.5Q284 315 284 280L284 0L53 0Z"/>
+        <path transform="translate(4323.641 0)" d="M32 265Q32 316 47.5 365Q63 414 93 453Q123 492 168 516Q213 540 272 540Q314 540 354.5 524Q395 508 421 473L424 473L424 526L641 526L641 54Q641 -32 613 -89Q585 -146 538.5 -179.5Q492 -213 433 -226.5Q374 -240 313 -240Q238 -240 163 -220.5Q88 -201 32 -163L133 -10Q171 -39 213 -52.5Q255 -66 293 -66Q318 -66 340.5 -59.5Q363 -53 380 -40.5Q397 -28 407 -9.5Q417 9 417 33L417 56L414 56Q395 34 357.5 17Q320 0 272 0Q211 0 166 21.5Q121 43 91 79.5Q61 116 46.5 164Q32 212 32 265ZM246 265Q246 227 268 201.5Q290 176 332 176Q373 176 397.5 202Q422 228 422 265Q422 300 397.5 326Q373 352 332 352Q290 352 268 326Q246 300 246 265Z"/>
+      </g>
+    </g>
   </g>
 </svg>
