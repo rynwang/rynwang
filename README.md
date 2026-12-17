@@ -12,4 +12,6 @@ I'm also interested in AI for Science, fintech, and autonomous driving.
 - **[OpenStereo](https://github.com/XiandaGuo/OpenStereo)** — Built the TensorRT deployment pipeline for real-time stereo matching.
 - **[Trackers](https://github.com/roboflow/trackers)** — Accelerated multi-object tracking with batched Kalman updates.
 
-I've also contributed to [CVXPY](https://github.com/cvxpy/cvxpy), [SymPy](https://github.com/sympy/sympy), [RDKit](https://github.com/rdkit/rdkit), [AnnData](https://github.com/scverse/anndata) and [PySCF](https://github.com/pyscf/pyscf).
+#### Also contributed to
+
+[CVXPY](https://github.com/cvxpy/cvxpy) · [SymPy](https://github.com/sympy/sympy) · [RDKit](https://github.com/rdkit/rdkit) · [AnnData](https://github.com/scverse/anndata) · [PySCF](https://github.com/pyscf/pyscf)
