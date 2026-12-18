@@ -8,7 +8,7 @@
       stroke-linejoin:round; stroke-linecap:round
     }
     #ryn-confetti .trace {fill:none;stroke:#4cd5bc;stroke-width:2;opacity:.23}
-    .accents {fill:none;stroke-width:5}
+    .accents {fill:none;stroke-width:3.5}
 
     @keyframes compute {
       0%, 65%, 100% { opacity: .55 }
@@ -28,6 +28,14 @@
     @keyframes float {
       0%, 100% { transform: translateY(-4px) }
       50% { transform: translateY(4px) }
+    }
+    @keyframes repo-bob {
+      0%, 100% { transform: translateY(-4px) scale(.97) }
+      50% { transform: translateY(4px) scale(1.03) }
+    }
+    @keyframes repo-sway {
+      0%, 100% { translate: -3px 0 }
+      50% { translate: 3px 0 }
     }
     @keyframes skyline-drift {
       0%, 100% { transform: translateX(-4px) }
@@ -146,10 +154,15 @@
       .candle:nth-of-type(5) { animation-delay: -2.3s }
       .radar path { transform-origin: 54px 9px; animation: sense 2s ease-out infinite }
       .radar path + path { animation-delay: -1s }
+      .repos use {
+        transform-box: fill-box;
+        transform-origin: center;
+        animation: repo-bob var(--period) ease-in-out var(--phase) infinite,
+                   repo-sway 11s ease-in-out var(--phase) infinite
+      }
       .accents > *, .sparkles { animation: float 6s ease-in-out infinite }
-      .accents > :nth-child(even) { animation-delay: -3s }
-      .accents > :nth-child(3n) { animation-delay: -1.5s }
-      .accents > :nth-child(5) { animation-delay: -4.5s }
+      .accents > :first-child { animation-delay: -1.5s }
+      .accents > :last-child { animation-delay: -3s }
     }
   </style>
   <defs>
@@ -200,6 +213,100 @@
     <!-- Each half turn spans 41 units. The extra full turn keeps the loop seamless. -->
     <path id="rungs" d="M9 -12V12M20 -18V18M31 -13V13"/>
 
+    <symbol id="hpc-ops" viewBox="0 0 64 64">
+      <!-- Small-size adaptation of Tencent/hpc-ops: assets/hpc-ops-logo.webp -->
+      <defs>
+        <linearGradient id="hpc-blue" x2="1" y2=".35">
+          <stop stop-color="#278aff"/>
+          <stop offset="1" stop-color="#7bdcff"/>
+        </linearGradient>
+      </defs>
+      <g fill="url(#hpc-blue)">
+        <path d="M25 48l17 11 17-12v-4l-17 11-13-9Z"/>
+        <path d="M19 34l7-3 15 10 9-6 10 4-18 12-23-13Z"/>
+        <path d="M19 24l9-4 17 10 5-2 12 6-5 3-7-3-9 6-22-13Z"/>
+        <rect x="32" y="11" width="5" height="5" rx="1"/>
+        <rect x="41" y="8" width="6" height="6" rx="1"/>
+        <rect x="47" y="17" width="8" height="8" rx="1.5"/>
+        <rect x="38" y="17" width="5" height="5" rx="1"/>
+        <rect x="50" y="3" width="4" height="4" rx="1"/>
+      </g>
+      <path d="M6 35h1m6 0h5M3 41h11m0 6h6" stroke="#289aff" stroke-width="3.5" stroke-linecap="round"/>
+    </symbol>
+    <symbol id="openstereo" viewBox="0 0 64 64">
+      <!-- Original stereo camera pictogram, not an official OpenStereo logo. -->
+      <rect x="2" y="12" width="60" height="40" rx="10" fill="#187b96"/>
+      <circle cx="19" cy="32" r="12" fill="#9bf1ea"/>
+      <circle cx="45" cy="32" r="12" fill="#ffcf72"/>
+      <g fill="#123149">
+        <circle cx="19" cy="32" r="7"/>
+        <circle cx="45" cy="32" r="7"/>
+      </g>
+      <path d="M17 30h.1M43 30h.1" stroke="#fff" stroke-width="4" stroke-linecap="round"/>
+    </symbol>
+    <symbol id="anndata" viewBox="0 10 200 200">
+      <!-- scverse/scverse.github.io: static/img/icons/anndata.svg, adjusted for inline size -->
+      <g fill="none" stroke="#74cbd8" stroke-width="16">
+        <rect x="60" y="69.461" width="130" height="130" />
+        <rect x="10" y="69.461" width="31" height="130" />
+        <path d="M190,49.461l0,-30l-130,0l0,30l130,0Z" />
+      </g>
+    </symbol>
+    <symbol id="pyscf" viewBox="38 17 205 205">
+      <!-- pyscf/pyscf-doc: logo/pyscf-logo-inkscape.svg, mark only -->
+      <g transform="translate(0,-812.36212)">
+        <path d="m 64.276858,831.26222 c -22.230395,-0.0204 -30.048286,17.95468 -17.279629,50.10027 12.982512,32.68399 43.898734,71.57333 78.711361,101.71593 l 13.92057,-9.93572 C 110.39423,949.24611 83.302366,917.52859 70.245048,889.81408 56.702749,861.07019 61.85774,844.30633 80.775308,843.94741 c 7.987421,-0.15154 18.430721,2.62044 30.950222,8.65468 42.17094,20.32588 91.9794,69.94341 111.23956,110.82362 19.26016,40.88019 0.67484,57.53789 -41.49611,37.21199 -6.36331,-3.06709 -12.90323,-6.80589 -19.48254,-11.07608 l -12.98316,11.90408 c 8.77252,6.2635 17.59777,11.8134 26.26316,16.4189 51.83418,27.5489 78.45206,11.0856 59.44755,-36.75898 C 215.70947,933.28102 158.27895,872.16815 106.44477,844.61917 89.436685,835.57966 75.133563,831.27221 64.276858,831.26222 z" fill="#ffd600" />
+        <path d="m 216.55944,832.40264 c -10.85671,0.01 -25.15983,4.30181 -42.16792,13.34132 -51.83418,27.54898 -109.249069,88.67748 -128.253585,136.52206 -19.004517,47.84458 7.597742,64.29228 59.431925,36.74338 34.70794,-18.4467 71.93395,-51.93774 98.44388,-86.42183 -0.54385,-0.73047 -1.10007,-1.45705 -1.65609,-2.18711 -24.21817,29.54016 -58.1479,57.81936 -88.11673,71.65884 -42.276265,19.523 -60.629996,2.9142 -40.996155,-37.08699 19.633842,-40.00123 69.822595,-88.2543 112.098855,-107.7773 11.8902,-5.49085 21.89186,-8.12702 29.68471,-8.18602 19.91506,-0.15077 25.42326,16.52215 11.31144,45.27303 -5.51933,11.24486 -13.45702,23.14116 -22.95097,34.86867 0.54753,0.69967 1.1009,1.39333 1.64047,2.09337 12.60304,-16.58004 22.69555,-33.34828 28.8098,-48.74115 12.76865,-32.14559 4.95076,-50.12074 -17.27963,-50.10027 z" fill="#72b6ec" />
+        <path d="m 333.35035,248.28076 a 24.243662,26.263966 0 1 1 -48.48732,0 24.243662,26.263966 0 1 1 48.48732,0 z" transform="matrix(0.50027385,0.16627953,0.26271614,-0.48510059,-79.89273,1059.4136)" fill="#72b6ec" />
+        <path d="m 617.5489,123.05786 a 78.791901,81.822357 0 1 1 0,-2e-5" transform="matrix(-0.14273235,0,0,0.13743391,201.4567,838.00836)" fill="#ffd600" />
+      </g>
+    </symbol>
+    <!-- SymPy at icon size: cube, tail, snake and highlights from icons/sympy.svg. -->
+    <!-- sympy/sympy: doc/src/logo/sympy.svg
+    Copyright (c) 2006-2023 SymPy Development Team
+
+    All rights reserved.
+
+    Redistribution and use in source and binary forms, with or without
+    modification, are permitted provided that the following conditions are met:
+
+      a. Redistributions of source code must retain the above copyright notice,
+         this list of conditions and the following disclaimer.
+      b. Redistributions in binary form must reproduce the above copyright
+         notice, this list of conditions and the following disclaimer in the
+         documentation and/or other materials provided with the distribution.
+      c. Neither the name of SymPy nor the names of its contributors
+         may be used to endorse or promote products derived from this software
+         without specific prior written permission.
+
+
+    THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS "AS IS"
+    AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE
+    IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE
+    ARE DISCLAIMED. IN NO EVENT SHALL THE REGENTS OR CONTRIBUTORS BE LIABLE FOR
+    ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL
+    DAMAGES (INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR
+    SERVICES; LOSS OF USE, DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER
+    CAUSED AND ON ANY THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT
+    LIABILITY, OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY
+    OUT OF THE USE OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH
+    DAMAGE.
+    -->
+    <symbol id="sympy" viewBox="30 28 692 502">
+      <path fill="#72ba45" d="m 171,334 c 0,0 -18,-10 -40,-16 -22,-6 -27,-4 -50,-7 -23,-3 -41,-4 -41,-4 l -1,-79 c 0,0 33,4 59,8 26,4 28,4 46,9 18,4 26,9 26,9 l 0,80 z"/>
+      <path fill="#c7e06d" d="m 163,277 c 0,0 -23,-10 -55,-16 -32,-5 -75,-8 -75,-8 l 0,-10 c 0,0 44,2 78,7 33,5 53,13 53,13 l 0,14 z"/>
+      <path fill="#2e642c" d="m 168,331 c 0,0 -13,-9 -46,-16 -32,-7 -85,-8 -85,-8 l 0,-30 c 0,0 44,1 77,7 33,6 52,14 52,14 l 0,34 z"/>
+      <path fill="#decd85" d="m 173,124 200,60 0,270 -200,-60 0,-270 z"/>
+      <path fill="#b9b083" d="m 573,124 -200,60 0,270 200,-60 0,-270 z"/>
+      <path fill="#eee5bd" d="m 173,124 200,60 200,-60 -200,-70 -200,70 z"/>
+      <path fill="#72ba45" d="m 249,444 c -5,-4 -18,-21 -22,-27 -10,-12 5,-3 19,0 38,11 82,24 120,35 21,-2 47,-6 64,-20 18,-24 23,-59 10,-87 -19,-25 -53,-30 -81,-38 -34,-8 -64,-27 -89,-52 -31,-25 -31,-72 -17,-106 8,-28 28,-52 56,-62 44,-19 93,-22 140,-20 46,2 91,10 133,28 20,8 36,8 57,4 11,4 23,10 30,16 12,12 18,33 29,45 20,23 -10,51 -35,37 -25,-7 -59,-1 -71,-30 -6,-16 -18,-20 -18,-41 -16,-15 -43,-17 -63,-21 -60,-9 -127,-12 -180,22 -23,14 -36,47 -21,70 20,19 50,20 75,28 49,11 101,29 129,74 14,23 14,52 16,78 1,42 -11,80 -56,108 -47,20 -87,17 -131,7 -38,-9 -64,-21 -94,-50 z"/>
+      <path fill="#2e642c" d="m 247,202 c 1,15 4,27 12,39 15,20 35,36 59,48 10,5 22,9 32,12 29,9 64,15 87,38 17,20 -1,-17 -17,-29 -43,-32 -106,-26 -145,-66 -11,-12 -22,-27 -28,-42 z"/>
+      <path fill="#2e642c" d="m 524,351 c -2,36 -9,82 -34,108 -42,30 -111,32 -159,15 -26,-8 -46,-20 -70,-33 -9,-5 -21,-18 -25,-20 -5,-2 5,15 12,22 29,33 66,43 116,54 44,6 74,9 119,-18 32,-24 37,-44 42,-68 4,-37 1,-35 -1,-60 z"/>
+      <path fill="#2e642c" d="m 307,202 c -10,-27 -6,-51 11,-66 21,-18 37,-24 68,-33 34,-3 48,-3 123,2 -57,-10 -133,-20 -187,9 -31,18 -44,59 -16,89 z"/>
+      <path fill="#2e642c" d="m 576,123 c 1,1 2,8 6,15 5,7 8,7 12,14 4,7 2,7 4,13 2,7 4,14 3,13 -1,-1 -3,-9 -8,-16 -5,-7 -7,-7 -10,-14 -4,-7 -4,-9 -5,-15 -2,-6 -2,-11 -1,-10 z"/>
+      <path fill="#c7e06d" d="m 263,190 c -5,-27 3,-58 25,-76 32,-28 76,-37 117,-38 57,-3 115,6 169,25 13,5 27,9 40,15 -43,-8 -84,-24 -128,-28 -35,-4 -71,-6 -107,-3 -31,4 -64,10 -86,34 -13,10 -22,25 -23,42 -4,19 2,40 16,53 15,11 15,11 26,16 7,3 7,4 9,8 1,2 0,4 1,6 -7,-1 -12,-2 -18,-4 -6,-3 -11,-6 -20,-14 C 273,215 265,205 263,190 z"/>
+      <circle cx="665" cy="139" r="10" fill="#214028"/>
+    </symbol>
     <!-- vllm-project/vllm-omni: apps/ComfyUI-vLLM-Omni/web/vllm-omni-mark.svg -->
     <symbol id="vllm-omni" viewBox="0 0 157 165">
       <polygon points="0,36 62,36 62,160" fill="#F1B844" />
@@ -288,7 +395,7 @@
   </g>
   <use xlink:href="#rc-orbit"/>
   <use xlink:href="#rc-orbit" transform="translate(960 0) scale(-1 1)"/>
-  <path fill="url(#rc-grid)" d="M19 136H91V219H19ZM869 147H943V223H869ZM226 41H279V80H226ZM679 210H737V252H679Z"/>
+  <path fill="url(#rc-grid)" d="M19 136H91V202H19ZM869 155H943V223H869ZM246 41H279V80H246ZM679 210H737V252H679Z"/>
   <g transform="translate(72 49) rotate(-17 46 46)">
     <use xlink:href="#rc-pins" transform="translate(8 0)"/>
     <use xlink:href="#rc-pins" transform="translate(8 84)"/>
@@ -343,29 +450,35 @@
     <path d="M20 44H32M77 44H89" stroke="#f7faf5" stroke-width="6"/>
     <path d="M44 49H65" stroke="#192841" stroke-width="4"/>
   </g>
+  <g class="repos">
+    <use xlink:href="#vllm-omni" x="27" y="42" width="30" height="32" style="--period:8s;--phase:-1s"/>
+    <use xlink:href="#hpc-ops" x="229" y="28" width="36" height="36" style="--period:9.5s;--phase:-5s"/>
+    <use xlink:href="#llama-cpp" x="199" y="96" width="30" height="30" style="--period:7s;--phase:-2.5s"/>
+    <use xlink:href="#rdkit" x="46" y="151" width="36" height="36" style="--period:10s;--phase:-7s"/>
+    <use xlink:href="#anndata" x="41" y="214" width="20" height="20" style="--period:6.5s;--phase:-3.5s"/>
+    <use xlink:href="#pyscf" x="236" y="208" width="24" height="24" style="--period:8.5s;--phase:-8s"/>
+    <use xlink:href="#cvxpy" x="692" y="69" width="34" height="34" style="--period:12s;--phase:-4s"/>
+    <use xlink:href="#sympy" x="888" y="119" width="30" height="30" style="--period:7.5s;--phase:-6s"/>
+    <use xlink:href="#openstereo" x="685" y="206" width="32" height="32" style="--period:9s;--phase:-9.5s"/>
+    <use xlink:href="#trackers" x="888" y="171" width="40" height="36" style="--period:10.5s;--phase:-2s"/>
+  </g>
   <g class="accents">
-    <use xlink:href="#vllm-omni" x="25" y="39" width="34" height="36"/>
-    <use xlink:href="#llama-cpp" x="205" y="96" width="34" height="34"/>
-    <use xlink:href="#rdkit" x="42" y="149" width="44" height="44"/>
-    <use xlink:href="#cvxpy" x="687" y="68" width="42" height="42"/>
-    <use xlink:href="#trackers" x="883" y="168" width="50" height="46"/>
-    <circle cx="244" cy="216" r="10" stroke="#ffc344"/>
-    <path d="M881 238l24 15 -26 8Z" stroke="#4cd5bc"/>
-    <path d="M305 222l-10 9 10 9M337 222l10 9 -10 9M325 217l-8 27" stroke="#598fff"/>
+    <circle cx="244" cy="154" r="7" stroke="#ffc344"/>
+    <path d="M884 238l17 10 -18 6Z" stroke="#4cd5bc"/>
+    <path d="M310 225l-7 6 7 6M332 225l7 6 -7 6M324 222l-6 18" stroke="#598fff"/>
   </g>
-  <use xlink:href="#rc-cross" transform="translate(182 46) rotate(12) scale(.8)" color="#ffc344"/>
-  <use xlink:href="#rc-cross" transform="translate(58 241) rotate(30)" color="#4cd5bc"/>
-  <use xlink:href="#rc-cross" transform="translate(914 60) rotate(18)" color="#ffc344"/>
-  <use xlink:href="#rc-cross" transform="translate(665 219) rotate(-16) scale(.84)" color="#ff7065"/>
+  <use xlink:href="#rc-cross" transform="translate(182 41) rotate(12) scale(.56)" color="#ffc344"/>
+  <use xlink:href="#rc-cross" transform="translate(914 52) rotate(18) scale(.7)" color="#ffc344"/>
+  <use xlink:href="#rc-cross" transform="translate(652 235) rotate(-16) scale(.58)" color="#ff7065"/>
   <g class="sparkles">
-    <use xlink:href="#rc-glint" transform="translate(284 93)" color="#b9a1ff"/>
-    <use xlink:href="#rc-glint" transform="translate(729 149) scale(.78)" color="#ffc344"/>
-    <use xlink:href="#rc-glint" transform="translate(621 57) scale(.65)" color="#4cd5bc"/>
-    <use xlink:href="#rc-glint" transform="translate(173 247) scale(.7)" color="#ff7065"/>
+    <use xlink:href="#rc-glint" transform="translate(284 93) scale(.72)" color="#b9a1ff"/>
+    <use xlink:href="#rc-glint" transform="translate(729 149) scale(.56)" color="#ffc344"/>
+    <use xlink:href="#rc-glint" transform="translate(621 57) scale(.48)" color="#4cd5bc"/>
+    <use xlink:href="#rc-glint" transform="translate(173 247) scale(.5)" color="#ff7065"/>
   </g>
-  <g fill="#598fff"><circle cx="97" cy="172" r="5"/><circle cx="889" cy="134" r="6"/><circle cx="392" cy="57" r="3"/></g>
-  <g fill="#ff7065"><circle cx="191" cy="153" r="5"/><circle cx="745" cy="50" r="5"/><circle cx="267" cy="158" r="3"/></g>
-  <g fill="#4cd5bc"><circle cx="608" cy="239" r="5"/><circle cx="683" cy="141" r="3"/><circle cx="355" cy="255" r="4"/></g>
+  <g fill="#598fff"><circle cx="101" cy="170" r="3.5"/><circle cx="392" cy="57" r="2.5"/></g>
+  <g fill="#ff7065"><circle cx="191" cy="151" r="3.5"/><circle cx="745" cy="50" r="3.5"/></g>
+  <g fill="#4cd5bc"><circle cx="683" cy="141" r="2.5"/><circle cx="355" cy="255" r="3"/></g>
   <g text-anchor="middle" fill="#f7faf5">
     <text x="480" y="108" font-size="34" font-weight="600" letter-spacing="-.9">Hi, I’m</text>
     <!-- Avenir Next Heavy outlines avoid baseline snapping during subpixel motion. -->
