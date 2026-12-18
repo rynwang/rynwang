@@ -29,14 +29,14 @@
       0%, 100% { transform: translateY(-4px) }
       50% { transform: translateY(4px) }
     }
-    /* Counter-rotate so each mark stays upright throughout its orbit. */
-    @keyframes repo-orbit {
-      from { transform: rotate(0deg) translateX(var(--radius)) rotate(0deg) }
-      to { transform: rotate(360deg) translateX(var(--radius)) rotate(-360deg) }
+    /* Shared travel limits, independent rhythms on the two axes. */
+    @keyframes repo-sway {
+      0%, 100% { transform: translateX(-1.1px) }
+      50% { transform: translateX(1.1px) }
     }
-    @keyframes repo-breathe {
-      0%, 100% { scale: .99 }
-      50% { scale: 1.01 }
+    @keyframes repo-float {
+      0%, 100% { transform: translateY(-1.5px) scale(.995) }
+      50% { transform: translateY(1.5px) scale(1.005) }
     }
     @keyframes skyline-drift {
       0%, 100% { transform: translateX(-4px) }
@@ -155,10 +155,12 @@
       .candle:nth-of-type(5) { animation-delay: -2.3s }
       .radar path { transform-origin: 54px 9px; animation: sense 2s ease-out infinite }
       .radar path + path { animation-delay: -1s }
-      .repos use {
+      .repos > g > g {
         transform-origin: 0 0;
-        animation: repo-orbit var(--period) linear var(--phase) infinite var(--direction),
-                   repo-breathe var(--period) ease-in-out var(--phase) infinite
+        animation: repo-float var(--y-time) cubic-bezier(.37, 0, .63, 1) var(--y-start) infinite
+      }
+      .repos use {
+        animation: repo-sway var(--x-time) cubic-bezier(.37, 0, .63, 1) var(--x-start) infinite
       }
       .accents > *, .sparkles { animation: float 6s ease-in-out infinite }
       .accents > :first-child { animation-delay: -1.5s }
@@ -452,35 +454,35 @@
   </g>
   <g class="repos">
     <!-- Local origins keep the breathing scale centered on each icon. -->
-    <g transform="translate(42 58)" style="--period:15s;--phase:-1s;--radius:1.8px;--direction:normal">
-      <use xlink:href="#vllm-omni" x="-15" y="-16" width="30" height="32"/>
+    <g transform="translate(42 58)" style="--x-time:18.3s;--x-start:-2s;--y-time:14.7s;--y-start:-5.7s">
+      <g><use xlink:href="#vllm-omni" x="-15" y="-16" width="30" height="32"/></g>
     </g>
-    <g transform="translate(247 46)" style="--period:18s;--phase:-4s;--radius:2px;--direction:reverse">
-      <use xlink:href="#hpc-ops" x="-18" y="-18" width="36" height="36"/>
+    <g transform="translate(247 46)" style="--x-time:15.8s;--x-start:-15s;--y-time:17.6s;--y-start:-11.5s">
+      <g><use xlink:href="#hpc-ops" x="-18" y="-18" width="36" height="36"/></g>
     </g>
-    <g transform="translate(214 111)" style="--period:16s;--phase:-11s;--radius:1.6px;--direction:normal">
-      <use xlink:href="#llama-cpp" x="-15" y="-15" width="30" height="30"/>
+    <g transform="translate(214 111)" style="--x-time:20.4s;--x-start:-14.8s;--y-time:15.3s;--y-start:-3.4s">
+      <g><use xlink:href="#llama-cpp" x="-15" y="-15" width="30" height="30"/></g>
     </g>
-    <g transform="translate(64 169)" style="--period:19s;--phase:-17s;--radius:1.8px;--direction:reverse">
-      <use xlink:href="#rdkit" x="-18" y="-18" width="36" height="36"/>
+    <g transform="translate(64 169)" style="--x-time:16.2s;--x-start:-2.8s;--y-time:19.1s;--y-start:-13.7s">
+      <g><use xlink:href="#rdkit" x="-18" y="-18" width="36" height="36"/></g>
     </g>
-    <g transform="translate(51 224)" style="--period:14s;--phase:-3s;--radius:1.3px;--direction:normal">
-      <use xlink:href="#anndata" x="-10" y="-10" width="20" height="20"/>
+    <g transform="translate(51 224)" style="--x-time:19.7s;--x-start:-12.4s;--y-time:16.4s;--y-start:-7.1s">
+      <g><use xlink:href="#anndata" x="-10" y="-10" width="20" height="20"/></g>
     </g>
-    <g transform="translate(248 220)" style="--period:17s;--phase:-9s;--radius:1.5px;--direction:reverse">
-      <use xlink:href="#pyscf" x="-12" y="-12" width="24" height="24"/>
+    <g transform="translate(248 220)" style="--x-time:17.1s;--x-start:-9.3s;--y-time:14.2s;--y-start:-11.2s">
+      <g><use xlink:href="#pyscf" x="-12" y="-12" width="24" height="24"/></g>
     </g>
-    <g transform="translate(709 86)" style="--period:20s;--phase:-8s;--radius:2px;--direction:normal">
-      <use xlink:href="#cvxpy" x="-17" y="-17" width="34" height="34"/>
+    <g transform="translate(709 86)" style="--x-time:16.8s;--x-start:-10.2s;--y-time:18.7s;--y-start:-3.8s">
+      <g><use xlink:href="#cvxpy" x="-17" y="-17" width="34" height="34"/></g>
     </g>
-    <g transform="translate(903 134)" style="--period:15.5s;--phase:-13s;--radius:1.4px;--direction:reverse">
-      <use xlink:href="#sympy" x="-15" y="-15" width="30" height="30"/>
+    <g transform="translate(903 134)" style="--x-time:19.4s;--x-start:-3.6s;--y-time:14.3s;--y-start:-11.7s">
+      <g><use xlink:href="#sympy" x="-15" y="-15" width="30" height="30"/></g>
     </g>
-    <g transform="translate(701 222)" style="--period:18.5s;--phase:-6s;--radius:1.7px;--direction:reverse">
-      <use xlink:href="#openstereo" x="-16" y="-16" width="32" height="32"/>
+    <g transform="translate(701 222)" style="--x-time:15.6s;--x-start:-6.8s;--y-time:16.9s;--y-start:-15.4s">
+      <g><use xlink:href="#openstereo" x="-16" y="-16" width="32" height="32"/></g>
     </g>
-    <g transform="translate(908 189)" style="--period:17.5s;--phase:-14s;--radius:1.9px;--direction:normal">
-      <use xlink:href="#trackers" x="-20" y="-18" width="40" height="36"/>
+    <g transform="translate(908 189)" style="--x-time:20.1s;--x-start:-13.4s;--y-time:15.1s;--y-start:-1.3s">
+      <g><use xlink:href="#trackers" x="-20" y="-18" width="40" height="36"/></g>
     </g>
   </g>
   <g class="accents">
