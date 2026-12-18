@@ -29,13 +29,14 @@
       0%, 100% { transform: translateY(-4px) }
       50% { transform: translateY(4px) }
     }
-    @keyframes repo-bob {
-      0%, 100% { transform: translateY(-4px) scale(.97) }
-      50% { transform: translateY(4px) scale(1.03) }
+    /* Counter-rotate so each mark stays upright throughout its orbit. */
+    @keyframes repo-orbit {
+      from { transform: rotate(0deg) translateX(var(--radius)) rotate(0deg) }
+      to { transform: rotate(360deg) translateX(var(--radius)) rotate(-360deg) }
     }
-    @keyframes repo-sway {
-      0%, 100% { translate: -3px 0 }
-      50% { translate: 3px 0 }
+    @keyframes repo-breathe {
+      0%, 100% { scale: .99 }
+      50% { scale: 1.01 }
     }
     @keyframes skyline-drift {
       0%, 100% { transform: translateX(-4px) }
@@ -155,10 +156,9 @@
       .radar path { transform-origin: 54px 9px; animation: sense 2s ease-out infinite }
       .radar path + path { animation-delay: -1s }
       .repos use {
-        transform-box: fill-box;
-        transform-origin: center;
-        animation: repo-bob var(--period) ease-in-out var(--phase) infinite,
-                   repo-sway 11s ease-in-out var(--phase) infinite
+        transform-origin: 0 0;
+        animation: repo-orbit var(--period) linear var(--phase) infinite var(--direction),
+                   repo-breathe var(--period) ease-in-out var(--phase) infinite
       }
       .accents > *, .sparkles { animation: float 6s ease-in-out infinite }
       .accents > :first-child { animation-delay: -1.5s }
@@ -451,16 +451,37 @@
     <path d="M44 49H65" stroke="#192841" stroke-width="4"/>
   </g>
   <g class="repos">
-    <use xlink:href="#vllm-omni" x="27" y="42" width="30" height="32" style="--period:8s;--phase:-1s"/>
-    <use xlink:href="#hpc-ops" x="229" y="28" width="36" height="36" style="--period:9.5s;--phase:-5s"/>
-    <use xlink:href="#llama-cpp" x="199" y="96" width="30" height="30" style="--period:7s;--phase:-2.5s"/>
-    <use xlink:href="#rdkit" x="46" y="151" width="36" height="36" style="--period:10s;--phase:-7s"/>
-    <use xlink:href="#anndata" x="41" y="214" width="20" height="20" style="--period:6.5s;--phase:-3.5s"/>
-    <use xlink:href="#pyscf" x="236" y="208" width="24" height="24" style="--period:8.5s;--phase:-8s"/>
-    <use xlink:href="#cvxpy" x="692" y="69" width="34" height="34" style="--period:12s;--phase:-4s"/>
-    <use xlink:href="#sympy" x="888" y="119" width="30" height="30" style="--period:7.5s;--phase:-6s"/>
-    <use xlink:href="#openstereo" x="685" y="206" width="32" height="32" style="--period:9s;--phase:-9.5s"/>
-    <use xlink:href="#trackers" x="888" y="171" width="40" height="36" style="--period:10.5s;--phase:-2s"/>
+    <!-- Local origins keep the breathing scale centered on each icon. -->
+    <g transform="translate(42 58)" style="--period:15s;--phase:-1s;--radius:1.8px;--direction:normal">
+      <use xlink:href="#vllm-omni" x="-15" y="-16" width="30" height="32"/>
+    </g>
+    <g transform="translate(247 46)" style="--period:18s;--phase:-4s;--radius:2px;--direction:reverse">
+      <use xlink:href="#hpc-ops" x="-18" y="-18" width="36" height="36"/>
+    </g>
+    <g transform="translate(214 111)" style="--period:16s;--phase:-11s;--radius:1.6px;--direction:normal">
+      <use xlink:href="#llama-cpp" x="-15" y="-15" width="30" height="30"/>
+    </g>
+    <g transform="translate(64 169)" style="--period:19s;--phase:-17s;--radius:1.8px;--direction:reverse">
+      <use xlink:href="#rdkit" x="-18" y="-18" width="36" height="36"/>
+    </g>
+    <g transform="translate(51 224)" style="--period:14s;--phase:-3s;--radius:1.3px;--direction:normal">
+      <use xlink:href="#anndata" x="-10" y="-10" width="20" height="20"/>
+    </g>
+    <g transform="translate(248 220)" style="--period:17s;--phase:-9s;--radius:1.5px;--direction:reverse">
+      <use xlink:href="#pyscf" x="-12" y="-12" width="24" height="24"/>
+    </g>
+    <g transform="translate(709 86)" style="--period:20s;--phase:-8s;--radius:2px;--direction:normal">
+      <use xlink:href="#cvxpy" x="-17" y="-17" width="34" height="34"/>
+    </g>
+    <g transform="translate(903 134)" style="--period:15.5s;--phase:-13s;--radius:1.4px;--direction:reverse">
+      <use xlink:href="#sympy" x="-15" y="-15" width="30" height="30"/>
+    </g>
+    <g transform="translate(701 222)" style="--period:18.5s;--phase:-6s;--radius:1.7px;--direction:reverse">
+      <use xlink:href="#openstereo" x="-16" y="-16" width="32" height="32"/>
+    </g>
+    <g transform="translate(908 189)" style="--period:17.5s;--phase:-14s;--radius:1.9px;--direction:normal">
+      <use xlink:href="#trackers" x="-20" y="-18" width="40" height="36"/>
+    </g>
   </g>
   <g class="accents">
     <circle cx="244" cy="154" r="7" stroke="#ffc344"/>
