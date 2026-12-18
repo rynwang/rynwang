@@ -309,6 +309,15 @@
       <path fill="#c7e06d" d="m 263,190 c -5,-27 3,-58 25,-76 32,-28 76,-37 117,-38 57,-3 115,6 169,25 13,5 27,9 40,15 -43,-8 -84,-24 -128,-28 -35,-4 -71,-6 -107,-3 -31,4 -64,10 -86,34 -13,10 -22,25 -23,42 -4,19 2,40 16,53 15,11 15,11 26,16 7,3 7,4 9,8 1,2 0,4 1,6 -7,-1 -12,-2 -18,-4 -6,-3 -11,-6 -20,-14 C 273,215 265,205 263,190 z"/>
       <circle cx="665" cy="139" r="10" fill="#214028"/>
     </symbol>
+    <!-- FLA: small-size vector adaptation of fla-org/flash-linear-attention, images/logo-dark.png -->
+    <symbol id="fla" viewBox="0 0 47 34">
+      <path transform="translate(7 0) skewX(-11.3)" fill="#ff5259"
+            d="M0 2v-.7h8v-.5h9v-.8h23v2Z M0 5.2v-.7h8v-.5h9v-.8h23v2Z M0 8.4v-.7h8v-.5h9v-.8h23v2Z
+               M0 11.6v-.7h8v-.5h9v-.8h9v2Z M0 14.8v-.7h8v-.5h9v-.8h9v2Z
+               M0 18v-.7h8v-.5h9v-.8h21v2Z M0 21.2v-.7h8v-.5h9v-.8h21v2Z
+               M0 24.4v-.7h8v-.5h9v-.8h9v2Z M0 27.6v-.7h8v-.5h9v-.8h9v2Z
+               M0 30.8v-.7h8v-.5h9v-.8h9v2Z M0 34v-.7h8v-.5h9v-.8h9v2Z"/>
+    </symbol>
     <!-- vllm-project/vllm-omni: apps/ComfyUI-vLLM-Omni/web/vllm-omni-mark.svg -->
     <symbol id="vllm-omni" viewBox="0 0 157 165">
       <polygon points="0,36 62,36 62,160" fill="#F1B844" />
@@ -457,6 +466,9 @@
     <g transform="translate(42 58)" style="--x-time:18.3s;--x-start:-2s;--y-time:14.7s;--y-start:-5.7s">
       <g><use xlink:href="#vllm-omni" x="-15" y="-16" width="30" height="32"/></g>
     </g>
+    <g transform="translate(187 32)" style="--x-time:17.8s;--x-start:-5.6s;--y-time:16.1s;--y-start:-12.9s">
+      <g><use xlink:href="#fla" x="-15" y="-11" width="30" height="22"/></g>
+    </g>
     <g transform="translate(247 46)" style="--x-time:15.8s;--x-start:-15s;--y-time:17.6s;--y-start:-11.5s">
       <g><use xlink:href="#hpc-ops" x="-18" y="-18" width="36" height="36"/></g>
     </g>
@@ -490,7 +502,6 @@
     <path d="M884 238l17 10 -18 6Z" stroke="#4cd5bc"/>
     <path d="M310 225l-7 6 7 6M332 225l7 6 -7 6M324 222l-6 18" stroke="#598fff"/>
   </g>
-  <use xlink:href="#rc-cross" transform="translate(182 41) rotate(12) scale(.56)" color="#ffc344"/>
   <use xlink:href="#rc-cross" transform="translate(914 52) rotate(18) scale(.7)" color="#ffc344"/>
   <use xlink:href="#rc-cross" transform="translate(652 235) rotate(-16) scale(.58)" color="#ff7065"/>
   <g class="sparkles">
