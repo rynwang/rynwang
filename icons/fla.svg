@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 47 34" width="64" height="64">
+  <!-- Small-size vector adaptation of fla-org/flash-linear-attention, images/logo-dark.png -->
+  <path transform="translate(7 0) skewX(-11.3)" fill="#ff5259"
+        d="M0 2v-.7h8v-.5h9v-.8h23v2Z M0 5.2v-.7h8v-.5h9v-.8h23v2Z M0 8.4v-.7h8v-.5h9v-.8h23v2Z
+           M0 11.6v-.7h8v-.5h9v-.8h9v2Z M0 14.8v-.7h8v-.5h9v-.8h9v2Z
+           M0 18v-.7h8v-.5h9v-.8h21v2Z M0 21.2v-.7h8v-.5h9v-.8h21v2Z
+           M0 24.4v-.7h8v-.5h9v-.8h9v2Z M0 27.6v-.7h8v-.5h9v-.8h9v2Z
+           M0 30.8v-.7h8v-.5h9v-.8h9v2Z M0 34v-.7h8v-.5h9v-.8h9v2Z"/>
+</svg>
