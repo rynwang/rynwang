@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 680" width="64" height="64">
+  <!-- Vector adaptation of sgl-project/sglang: assets/logo_square.svg -->
+  <g fill="none" stroke="#e05528" stroke-width="34" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M483 196C483 283 380 371 286 371"/>
+    <path d="M195 316C263 316 330 417 330 518"/>
+  </g>
+  <g fill="#fde3d5" stroke="#e05528" stroke-width="34" stroke-linejoin="round">
+    <circle cx="113" cy="316" r="83"/>
+    <circle cx="483" cy="113" r="83"/>
+    <rect x="234" y="516" width="192" height="134" rx="24"/>
+  </g>
+  <path d="M298 559l-24 24 24 24M362 559l24 24-24 24M338 553l-16 60"
+        fill="none" stroke="#c8431b" stroke-width="24" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

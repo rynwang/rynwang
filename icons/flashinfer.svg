@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="5 1 90 96" width="64" height="64">
+  <!-- Vector adaptation of flashinfer-ai organization mark -->
+  <defs>
+    <linearGradient id="fi-grad" gradientUnits="userSpaceOnUse" x1="20" y1="88" x2="80" y2="14">
+      <stop offset="0%" stop-color="#5da8f6"/>
+      <stop offset="28%" stop-color="#9b55ec"/>
+      <stop offset="58%" stop-color="#dc34b5"/>
+      <stop offset="82%" stop-color="#ee416b"/>
+      <stop offset="100%" stop-color="#f37c38"/>
+    </linearGradient>
+  </defs>
+  <g fill="url(#fi-grad)">
+    <path d="M50.11 37.15A17.39 17.39 0 1 0 35.10 8.59A28.66 28.66 0 0 1 50.11 37.15Z"/>
+    <path d="M60.04 46.33A17.38 17.38 0 1 0 77.30 19.07A28.98 28.98 0 0 1 60.04 46.33Z"/>
+    <path d="M32.99 37.80A12.72 12.72 0 1 0 9.40 36.84A21.07 21.07 0 0 1 32.99 37.80Z"/>
+    <path d="M29.78 57.09A12.48 12.48 0 1 0 17.36 76.64A20.78 20.78 0 0 1 29.78 57.09Z"/>
+    <path d="M59.52 61.44A14.62 14.62 0 1 0 86.63 62.54A24.13 24.13 0 0 1 59.52 61.44Z"/>
+    <path d="M44.05 66.24A14.60 14.60 0 1 0 56.67 90.21A24.08 24.08 0 0 1 44.05 66.24Z"/>
+  </g>
+</svg>
