@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 88 98" width="64" height="64">
+  <!-- Vector adaptation of llm-d/llm-d.github.io: static/img/llm-d-favicon.svg -->
+  <g fill="none" stroke-width="7.6" stroke-linejoin="round">
+    <path d="M62.8 55.5Q65.4 54.0 68.0 55.5L79.8 62.3Q82.4 63.8 82.4 66.8L82.4 80.5Q82.4 83.5 79.8 85.0L68.0 91.8Q65.4 93.3 62.8 91.8L51.0 85.0Q48.3 83.5 48.3 80.5L48.3 66.8Q48.3 63.8 51.0 62.3Z" stroke="#64748b"/>
+    <path d="M78.6 43.0L86.2 38.6V70.8H78.6Z" fill="#64748b" stroke="none"/>
+    <g transform="rotate(-120 50.73 48.61)" stroke="#8d3b91">
+      <path d="M62.8 55.5Q65.4 54.0 68.0 55.5L79.8 62.3Q82.4 63.8 82.4 66.8L82.4 80.5Q82.4 83.5 79.8 85.0L68.0 91.8Q65.4 93.3 62.8 91.8L51.0 85.0Q48.3 83.5 48.3 80.5L48.3 66.8Q48.3 63.8 51.0 62.3Z"/>
+      <path d="M78.6 43.0L86.2 38.6V70.8H78.6Z" fill="#8d3b91" stroke="none"/>
+    </g>
+    <g transform="rotate(120 50.73 48.61)" stroke="#8d3b91">
+      <path d="M62.8 55.5Q65.4 54.0 68.0 55.5L79.8 62.3Q82.4 63.8 82.4 66.8L82.4 80.5Q82.4 83.5 79.8 85.0L68.0 91.8Q65.4 93.3 62.8 91.8L51.0 85.0Q48.3 83.5 48.3 80.5L48.3 66.8Q48.3 63.8 51.0 62.3Z"/>
+      <path d="M78.6 43.0L86.2 38.6V70.8H78.6Z" fill="#8d3b91" stroke="none"/>
+    </g>
+  </g>
+</svg>

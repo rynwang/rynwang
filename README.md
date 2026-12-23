@@ -16,9 +16,10 @@ I'm also interested in AI for Science, fintech, and autonomous driving.
 
 #### Also contributed to
 
-- **LLM & math** — [<img src="./icons/flashinfer.svg" width="18" height="18" align="absmiddle" alt="">&nbsp;FlashInfer](https://github.com/flashinfer-ai/flashinfer)
-  · [<img src="./icons/cvxpy.svg" width="18" height="18" align="absmiddle" alt="">&nbsp;CVXPY](https://github.com/cvxpy/cvxpy)
-  · [<img src="./icons/sympy.svg" width="18" height="18" align="absmiddle" alt="">&nbsp;SymPy](https://github.com/sympy/sympy)
+- **LLM** — [<img src="./icons/flashinfer.svg" width="18" height="18" align="absmiddle" alt="">&nbsp;FlashInfer](https://github.com/flashinfer-ai/flashinfer)
+  · [<img src="./icons/llm-d.svg" width="18" height="18" align="absmiddle" alt="">&nbsp;llm-d](https://github.com/llm-d/llm-d-router)
 - **AI for Science** — [<img src="./icons/rdkit.svg" width="18" height="18" align="absmiddle" alt="">&nbsp;RDKit](https://github.com/rdkit/rdkit)
   · [<img src="./icons/anndata.svg" width="18" height="18" align="absmiddle" alt="">&nbsp;AnnData](https://github.com/scverse/anndata)
   · [<img src="./icons/pyscf.svg" width="18" height="18" align="absmiddle" alt="">&nbsp;PySCF](https://github.com/pyscf/pyscf)
+  · [<img src="./icons/cvxpy.svg" width="18" height="18" align="absmiddle" alt="">&nbsp;CVXPY](https://github.com/cvxpy/cvxpy)
+  · [<img src="./icons/sympy.svg" width="18" height="18" align="absmiddle" alt="">&nbsp;SymPy](https://github.com/sympy/sympy)
